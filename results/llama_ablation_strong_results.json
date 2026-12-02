@@ -1,0 +1,6082 @@
+{
+  "source_sha256": "65549a3b4a04a3163c7d0bc79dd249d9ce80ef0ad15eaa5df4961d650691c01a",
+  "model": {
+    "model": "unsloth/Llama-3.2-1B-Instruct",
+    "revision": "5a8abab4a5d6f164389b1079fb721cfab8d7126c",
+    "weights_sha256": "1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f",
+    "layers": 16,
+    "python": "3.12.11",
+    "torch": "2.15.0",
+    "transformers": "5.24.0",
+    "dtype": "torch.float32",
+    "device": "cpu",
+    "seed": 42,
+    "batch_size": 8,
+    "max_new_tokens": 6,
+    "peak_floor": 0.01,
+    "qwen_results_sha256": "e0f2c8b3501745a429027fbfd5ee7fb0d18ec5446c6f3f9800368bde89475e00"
+  },
+  "layer": 13,
+  "doses": [
+    2,
+    4
+  ],
+  "local_tolerance": 0.005,
+  "norm_cap": 0.08,
+  "pilot": [
+    {
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"eau\" - 中文: \"",
+      "direction": "FR→ZH",
+      "concept_id": "eau",
+      "words": {
+        "FR": "eau",
+        "EN": "water",
+        "ZH": "水"
+      },
+      "exact": true,
+      "index": 0,
+      "en_ids": [
+        3090,
+        13284
+      ],
+      "zh_ids": [
+        53610,
+        107732
+      ],
+      "foil": "dog",
+      "foil_ids": [
+        5679,
+        18964
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -0.3900871276855469,
+        "local_zh": -1.7574748992919922,
+        "local_foil": -24.642436981201172,
+        "final_zh": -0.0065670013427734375,
+        "top1": true
+      },
+      "relative_norm": 0.025039732456207275,
+      "treatment_local": {
+        "local_en": -1.0832691192626953,
+        "local_zh": -1.7575111389160156
+      },
+      "reason": null,
+      "max_local_error": 6.4849853515625e-05,
+      "max_zh_shift": 6.4849853515625e-05,
+      "arms": {
+        "english": {
+          "local_en": -1.0832691192626953,
+          "local_zh": -1.757516860961914,
+          "local_foil": -23.841318130493164,
+          "final_zh": -0.008932113647460938,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.3900890350341797,
+          "local_zh": -1.7574806213378906,
+          "local_foil": -27.627531051635742,
+          "final_zh": -0.0057392120361328125,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.39006805419921875,
+          "local_zh": -1.7575397491455078,
+          "local_foil": -24.68573570251465,
+          "final_zh": -0.0067157745361328125,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.39008140563964844,
+          "local_zh": -1.7575054168701172,
+          "local_foil": -24.604007720947266,
+          "final_zh": -0.0067424774169921875,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.3900718688964844,
+          "local_zh": -1.7575206756591797,
+          "local_foil": -24.62665557861328,
+          "final_zh": -0.006591796875,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.39006614685058594,
+          "local_zh": -1.7575263977050781,
+          "local_foil": -24.615028381347656,
+          "final_zh": -0.0073375701904296875,
+          "top1": true
+        }
+      }
+    },
+    {
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"eau\" - 中文: \"",
+      "direction": "FR→ZH",
+      "concept_id": "eau",
+      "words": {
+        "FR": "eau",
+        "EN": "water",
+        "ZH": "水"
+      },
+      "exact": true,
+      "index": 0,
+      "en_ids": [
+        3090,
+        13284
+      ],
+      "zh_ids": [
+        53610,
+        107732
+      ],
+      "foil": "dog",
+      "foil_ids": [
+        5679,
+        18964
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -0.3900871276855469,
+        "local_zh": -1.7574748992919922,
+        "local_foil": -24.642436981201172,
+        "final_zh": -0.0065670013427734375,
+        "top1": true
+      },
+      "relative_norm": 0.03729778528213501,
+      "treatment_local": {
+        "local_en": -1.7763824462890625,
+        "local_zh": -1.7574748992919922
+      },
+      "reason": null,
+      "max_local_error": 6.29425048828125e-05,
+      "max_zh_shift": 6.29425048828125e-05,
+      "arms": {
+        "english": {
+          "local_en": -1.776388168334961,
+          "local_zh": -1.757476806640625,
+          "local_foil": -23.674287796020508,
+          "final_zh": -0.009166717529296875,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.3900642395019531,
+          "local_zh": -1.757537841796875,
+          "local_foil": -29.08007049560547,
+          "final_zh": -0.0054035186767578125,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.3900737762451172,
+          "local_zh": -1.7575244903564453,
+          "local_foil": -24.7017765045166,
+          "final_zh": -0.00679779052734375,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.3900794982910156,
+          "local_zh": -1.7575016021728516,
+          "local_foil": -24.58017349243164,
+          "final_zh": -0.0068359375,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.39007568359375,
+          "local_zh": -1.7575244903564453,
+          "local_foil": -24.613872528076172,
+          "final_zh": -0.0066089630126953125,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.3900718688964844,
+          "local_zh": -1.75750732421875,
+          "local_foil": -24.59659194946289,
+          "final_zh": -0.0077686309814453125,
+          "top1": true
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "concept_id": "chien",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"chien\" - 中文: \"",
+      "words": {
+        "FR": "chien",
+        "DE": "Hund",
+        "EN": "dog",
+        "ZH": "狗"
+      },
+      "exact": true,
+      "index": 1,
+      "en_ids": [
+        5679,
+        18964
+      ],
+      "zh_ids": [
+        117513
+      ],
+      "foil": "cat",
+      "foil_ids": [
+        4719,
+        8415
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.6031970977783203,
+        "local_zh": -4.276178359985352,
+        "local_foil": -11.089885711669922,
+        "final_zh": -0.59912109375,
+        "top1": true
+      },
+      "relative_norm": 0.00906630139797926,
+      "treatment_local": {
+        "local_en": -4.296415328979492,
+        "local_zh": -4.276227951049805
+      },
+      "reason": null,
+      "max_local_error": 7.104873657226562e-05,
+      "max_zh_shift": 4.9591064453125e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.296415328979492,
+          "local_zh": -4.276227951049805,
+          "local_foil": -11.320271492004395,
+          "final_zh": -0.57049560546875,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.6032276153564453,
+          "local_zh": -4.2761688232421875,
+          "local_foil": -12.084482192993164,
+          "final_zh": -0.5409164428710938,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.603208541870117,
+          "local_zh": -4.2761688232421875,
+          "local_foil": -11.079143524169922,
+          "final_zh": -0.5938320159912109,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.603181838989258,
+          "local_zh": -4.276142120361328,
+          "local_foil": -11.107874870300293,
+          "final_zh": -0.5845375061035156,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.6031951904296875,
+          "local_zh": -4.27618408203125,
+          "local_foil": -11.088629722595215,
+          "final_zh": -0.6053714752197266,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.60321044921875,
+          "local_zh": -4.276178359985352,
+          "local_foil": -11.091140747070312,
+          "final_zh": -0.6036605834960938,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "chat",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"chat\" - 中文: \"",
+      "words": {
+        "FR": "chat",
+        "DE": "Katze",
+        "EN": "cat",
+        "ZH": "猫"
+      },
+      "exact": true,
+      "index": 2,
+      "en_ids": [
+        4719,
+        8415
+      ],
+      "zh_ids": [
+        108429
+      ],
+      "foil": "fish",
+      "foil_ids": [
+        7795,
+        18668
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -5.711358070373535,
+        "local_zh": -6.502422332763672,
+        "local_foil": -9.135737419128418,
+        "final_zh": -0.4114818572998047,
+        "top1": true
+      },
+      "relative_norm": 0.007403794676065445,
+      "treatment_local": {
+        "local_en": -6.4045305252075195,
+        "local_zh": -6.502480506896973
+      },
+      "reason": null,
+      "max_local_error": 5.817413330078125e-05,
+      "max_zh_shift": 5.817413330078125e-05,
+      "arms": {
+        "english": {
+          "local_en": -6.4045305252075195,
+          "local_zh": -6.502480506896973,
+          "local_foil": -9.250163078308105,
+          "final_zh": -0.3903026580810547,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -5.711342811584473,
+          "local_zh": -6.502432823181152,
+          "local_foil": -9.917147636413574,
+          "final_zh": -0.39266014099121094,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -5.711338996887207,
+          "local_zh": -6.502435684204102,
+          "local_foil": -9.149967193603516,
+          "final_zh": -0.40957069396972656,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -5.71136474609375,
+          "local_zh": -6.502427101135254,
+          "local_foil": -9.155308723449707,
+          "final_zh": -0.4067726135253906,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -5.711358070373535,
+          "local_zh": -6.502442359924316,
+          "local_foil": -9.154372215270996,
+          "final_zh": -0.4088153839111328,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -5.711358070373535,
+          "local_zh": -6.502443313598633,
+          "local_foil": -9.155585289001465,
+          "final_zh": -0.41216087341308594,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "poisson",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"poisson\" - 中文: \"",
+      "words": {
+        "FR": "poisson",
+        "DE": "Fisch",
+        "EN": "fish",
+        "ZH": "鱼"
+      },
+      "exact": true,
+      "index": 3,
+      "en_ids": [
+        7795,
+        18668
+      ],
+      "zh_ids": [
+        112101
+      ],
+      "foil": "tree",
+      "foil_ids": [
+        5021,
+        9528
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -0.11840057373046875,
+        "local_zh": -9.05368709564209,
+        "local_foil": -24.024927139282227,
+        "final_zh": -0.2794475555419922,
+        "top1": true
+      },
+      "relative_norm": 0.028410544618964195,
+      "treatment_local": {
+        "local_en": -0.8119163513183594,
+        "local_zh": -9.053915977478027
+      },
+      "reason": null,
+      "max_local_error": 0.0003685951232910156,
+      "max_zh_shift": 0.0002288818359375,
+      "arms": {
+        "english": {
+          "local_en": -0.8119163513183594,
+          "local_zh": -9.053915977478027,
+          "local_foil": -23.520612716674805,
+          "final_zh": -0.3284721374511719,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.11841583251953125,
+          "local_zh": -9.053659439086914,
+          "local_foil": -27.457921981811523,
+          "final_zh": -0.23316383361816406,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.11840248107910156,
+          "local_zh": -9.05367660522461,
+          "local_foil": -23.973834991455078,
+          "final_zh": -0.2844219207763672,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.11840438842773438,
+          "local_zh": -9.053668022155762,
+          "local_foil": -23.957468032836914,
+          "final_zh": -0.2584648132324219,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.118408203125,
+          "local_zh": -9.053644180297852,
+          "local_foil": -23.920785903930664,
+          "final_zh": -0.28363800048828125,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.11840438842773438,
+          "local_zh": -9.053659439086914,
+          "local_foil": -24.055530548095703,
+          "final_zh": -0.28815460205078125,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "arbre",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"arbre\" - 中文: \"",
+      "words": {
+        "FR": "arbre",
+        "DE": "Baum",
+        "EN": "tree",
+        "ZH": "树"
+      },
+      "exact": true,
+      "index": 4,
+      "en_ids": [
+        5021,
+        9528
+      ],
+      "zh_ids": [
+        110712
+      ],
+      "foil": "flower",
+      "foil_ids": [
+        23153,
+        39853
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -1.935129165649414,
+        "local_zh": -8.589826583862305,
+        "local_foil": -22.416250228881836,
+        "final_zh": -0.12901687622070312,
+        "top1": true
+      },
+      "relative_norm": 0.011547272093594074,
+      "treatment_local": {
+        "local_en": -2.6283111572265625,
+        "local_zh": -8.589868545532227
+      },
+      "reason": null,
+      "max_local_error": 5.14984130859375e-05,
+      "max_zh_shift": 5.14984130859375e-05,
+      "arms": {
+        "english": {
+          "local_en": -2.6283111572265625,
+          "local_zh": -8.589868545532227,
+          "local_foil": -22.621780395507812,
+          "final_zh": -0.12555694580078125,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.9351215362548828,
+          "local_zh": -8.58983039855957,
+          "local_foil": -23.726699829101562,
+          "final_zh": -0.11237907409667969,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.9351177215576172,
+          "local_zh": -8.589828491210938,
+          "local_foil": -22.424461364746094,
+          "final_zh": -0.12688255310058594,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.9350910186767578,
+          "local_zh": -8.589815139770508,
+          "local_foil": -22.414297103881836,
+          "final_zh": -0.12972640991210938,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.9350833892822266,
+          "local_zh": -8.589803695678711,
+          "local_foil": -22.40757942199707,
+          "final_zh": -0.1261882781982422,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.9351139068603516,
+          "local_zh": -8.589775085449219,
+          "local_foil": -22.450366973876953,
+          "final_zh": -0.13423919677734375,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "fleur",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"fleur\" - 中文: \"",
+      "words": {
+        "FR": "fleur",
+        "DE": "Blume",
+        "EN": "flower",
+        "ZH": "花"
+      },
+      "exact": true,
+      "index": 5,
+      "en_ids": [
+        23153,
+        39853
+      ],
+      "zh_ids": [
+        102185,
+        118111
+      ],
+      "foil": "sun",
+      "foil_ids": [
+        7160,
+        40619
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.3564014434814453,
+        "local_zh": -5.210033416748047,
+        "local_foil": -19.042627334594727,
+        "final_zh": -0.029773712158203125,
+        "top1": true
+      },
+      "relative_norm": 0.011028067208826542,
+      "treatment_local": {
+        "local_en": -4.049551010131836,
+        "local_zh": -5.21000862121582
+      },
+      "reason": null,
+      "max_local_error": 6.29425048828125e-05,
+      "max_zh_shift": 2.6702880859375e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.049551010131836,
+          "local_zh": -5.21000862121582,
+          "local_foil": -19.19551658630371,
+          "final_zh": -0.027975082397460938,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.3563976287841797,
+          "local_zh": -5.210025787353516,
+          "local_foil": -20.437746047973633,
+          "final_zh": -0.027652740478515625,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.3564376831054688,
+          "local_zh": -5.210025787353516,
+          "local_foil": -19.026227951049805,
+          "final_zh": -0.030015945434570312,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.356464385986328,
+          "local_zh": -5.210060119628906,
+          "local_foil": -18.99605941772461,
+          "final_zh": -0.03105926513671875,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.356433868408203,
+          "local_zh": -5.21002197265625,
+          "local_foil": -19.072410583496094,
+          "final_zh": -0.029695510864257812,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.3563995361328125,
+          "local_zh": -5.210018157958984,
+          "local_foil": -19.029193878173828,
+          "final_zh": -0.030101776123046875,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "pomme",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"pomme\" - 中文: \"",
+      "words": {
+        "FR": "pomme",
+        "DE": "Apfel",
+        "EN": "apple",
+        "ZH": "苹果"
+      },
+      "exact": true,
+      "index": 7,
+      "en_ids": [
+        23182,
+        24149
+      ],
+      "zh_ids": [
+        127392
+      ],
+      "foil": "bread",
+      "foil_ids": [
+        16385,
+        48616
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.377981185913086,
+        "local_zh": -5.824013710021973,
+        "local_foil": -15.011456489562988,
+        "final_zh": -0.6729545593261719,
+        "top1": true
+      },
+      "relative_norm": 0.009505794383585453,
+      "treatment_local": {
+        "local_en": -4.071137428283691,
+        "local_zh": -5.824034690856934
+      },
+      "reason": null,
+      "max_local_error": 2.193450927734375e-05,
+      "max_zh_shift": 2.09808349609375e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.071137428283691,
+          "local_zh": -5.824034690856934,
+          "local_foil": -15.182415008544922,
+          "final_zh": -0.6485118865966797,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.3779735565185547,
+          "local_zh": -5.824016571044922,
+          "local_foil": -16.12488555908203,
+          "final_zh": -0.6351375579833984,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.3779592514038086,
+          "local_zh": -5.824000358581543,
+          "local_foil": -14.954200744628906,
+          "final_zh": -0.6691513061523438,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.3779611587524414,
+          "local_zh": -5.824002265930176,
+          "local_foil": -14.98742961883545,
+          "final_zh": -0.6640186309814453,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.377962112426758,
+          "local_zh": -5.824001312255859,
+          "local_foil": -15.017844200134277,
+          "final_zh": -0.6619243621826172,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.3779659271240234,
+          "local_zh": -5.824027061462402,
+          "local_foil": -15.027021408081055,
+          "final_zh": -0.6770706176757812,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "chien",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"chien\" - 中文: \"",
+      "words": {
+        "FR": "chien",
+        "DE": "Hund",
+        "EN": "dog",
+        "ZH": "狗"
+      },
+      "exact": true,
+      "index": 1,
+      "en_ids": [
+        5679,
+        18964
+      ],
+      "zh_ids": [
+        117513
+      ],
+      "foil": "cat",
+      "foil_ids": [
+        4719,
+        8415
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.6031970977783203,
+        "local_zh": -4.276178359985352,
+        "local_foil": -11.089885711669922,
+        "final_zh": -0.59912109375,
+        "top1": true
+      },
+      "relative_norm": 0.017689436674118042,
+      "treatment_local": {
+        "local_en": -4.989496231079102,
+        "local_zh": -4.276145935058594
+      },
+      "reason": null,
+      "max_local_error": 5.7220458984375e-05,
+      "max_zh_shift": 5.14984130859375e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.989496231079102,
+          "local_zh": -4.276145935058594,
+          "local_foil": -11.571824073791504,
+          "final_zh": -0.5382766723632812,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.6032543182373047,
+          "local_zh": -4.2762298583984375,
+          "local_foil": -13.035183906555176,
+          "final_zh": -0.49001312255859375,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.603208541870117,
+          "local_zh": -4.276166915893555,
+          "local_foil": -11.068315505981445,
+          "final_zh": -0.5889225006103516,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.603208541870117,
+          "local_zh": -4.276174545288086,
+          "local_foil": -11.124368667602539,
+          "final_zh": -0.5711727142333984,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.6031837463378906,
+          "local_zh": -4.276176452636719,
+          "local_foil": -11.086901664733887,
+          "final_zh": -0.611328125,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.6032257080078125,
+          "local_zh": -4.27617073059082,
+          "local_foil": -11.091679573059082,
+          "final_zh": -0.6081275939941406,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "chat",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"chat\" - 中文: \"",
+      "words": {
+        "FR": "chat",
+        "DE": "Katze",
+        "EN": "cat",
+        "ZH": "猫"
+      },
+      "exact": true,
+      "index": 2,
+      "en_ids": [
+        4719,
+        8415
+      ],
+      "zh_ids": [
+        108429
+      ],
+      "foil": "fish",
+      "foil_ids": [
+        7795,
+        18668
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -5.711358070373535,
+        "local_zh": -6.502422332763672,
+        "local_foil": -9.135737419128418,
+        "final_zh": -0.4114818572998047,
+        "top1": true
+      },
+      "relative_norm": 0.01467955019325018,
+      "treatment_local": {
+        "local_en": -7.097655296325684,
+        "local_zh": -6.5024309158325195
+      },
+      "reason": null,
+      "max_local_error": 3.24249267578125e-05,
+      "max_zh_shift": 3.24249267578125e-05,
+      "arms": {
+        "english": {
+          "local_en": -7.097655296325684,
+          "local_zh": -6.5024309158325195,
+          "local_foil": -9.380966186523438,
+          "final_zh": -0.36902427673339844,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -5.711366653442383,
+          "local_zh": -6.502444267272949,
+          "local_foil": -10.685328483581543,
+          "final_zh": -0.3750953674316406,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -5.711362838745117,
+          "local_zh": -6.502438545227051,
+          "local_foil": -9.163729667663574,
+          "final_zh": -0.40773963928222656,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -5.711359024047852,
+          "local_zh": -6.502442359924316,
+          "local_foil": -9.17426586151123,
+          "final_zh": -0.4022712707519531,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -5.711367607116699,
+          "local_zh": -6.50245475769043,
+          "local_foil": -9.172396659851074,
+          "final_zh": -0.4062614440917969,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -5.7113542556762695,
+          "local_zh": -6.502443313598633,
+          "local_foil": -9.174839973449707,
+          "final_zh": -0.4129314422607422,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "poisson",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"poisson\" - 中文: \"",
+      "words": {
+        "FR": "poisson",
+        "DE": "Fisch",
+        "EN": "fish",
+        "ZH": "鱼"
+      },
+      "exact": true,
+      "index": 3,
+      "en_ids": [
+        7795,
+        18668
+      ],
+      "zh_ids": [
+        112101
+      ],
+      "foil": "tree",
+      "foil_ids": [
+        5021,
+        9528
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -0.11840057373046875,
+        "local_zh": -9.05368709564209,
+        "local_foil": -24.024927139282227,
+        "final_zh": -0.2794475555419922,
+        "top1": true
+      },
+      "relative_norm": 0.03999008610844612,
+      "treatment_local": {
+        "local_en": -1.5047130584716797,
+        "local_zh": -9.053679466247559
+      },
+      "reason": null,
+      "max_local_error": 4.863739013671875e-05,
+      "max_zh_shift": 4.863739013671875e-05,
+      "arms": {
+        "english": {
+          "local_en": -1.5047130584716797,
+          "local_zh": -9.053679466247559,
+          "local_foil": -23.52098274230957,
+          "final_zh": -0.31783485412597656,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.11842727661132812,
+          "local_zh": -9.053733825683594,
+          "local_foil": -28.842374801635742,
+          "final_zh": -0.21694374084472656,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.11840438842773438,
+          "local_zh": -9.053656578063965,
+          "local_foil": -23.94855308532715,
+          "final_zh": -0.2867546081542969,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.11840438842773438,
+          "local_zh": -9.053667068481445,
+          "local_foil": -23.925580978393555,
+          "final_zh": -0.2508049011230469,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.11840629577636719,
+          "local_zh": -9.053664207458496,
+          "local_foil": -23.87398338317871,
+          "final_zh": -0.28563499450683594,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.118408203125,
+          "local_zh": -9.053638458251953,
+          "local_foil": -24.0636043548584,
+          "final_zh": -0.29199790954589844,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "arbre",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"arbre\" - 中文: \"",
+      "words": {
+        "FR": "arbre",
+        "DE": "Baum",
+        "EN": "tree",
+        "ZH": "树"
+      },
+      "exact": true,
+      "index": 4,
+      "en_ids": [
+        5021,
+        9528
+      ],
+      "zh_ids": [
+        110712
+      ],
+      "foil": "flower",
+      "foil_ids": [
+        23153,
+        39853
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -1.935129165649414,
+        "local_zh": -8.589826583862305,
+        "local_foil": -22.416250228881836,
+        "final_zh": -0.12901687622070312,
+        "top1": true
+      },
+      "relative_norm": 0.02261447161436081,
+      "treatment_local": {
+        "local_en": -3.3214168548583984,
+        "local_zh": -8.589841842651367
+      },
+      "reason": null,
+      "max_local_error": 4.76837158203125e-05,
+      "max_zh_shift": 4.57763671875e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.3214168548583984,
+          "local_zh": -8.589841842651367,
+          "local_foil": -22.834678649902344,
+          "final_zh": -0.12226295471191406,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.9351119995117188,
+          "local_zh": -8.589780807495117,
+          "local_foil": -24.978126525878906,
+          "final_zh": -0.09885025024414062,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.9351444244384766,
+          "local_zh": -8.589813232421875,
+          "local_foil": -22.429737091064453,
+          "final_zh": -0.12488937377929688,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.9351348876953125,
+          "local_zh": -8.589836120605469,
+          "local_foil": -22.409992218017578,
+          "final_zh": -0.13051414489746094,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.935110092163086,
+          "local_zh": -8.589807510375977,
+          "local_foil": -22.39696502685547,
+          "final_zh": -0.12362098693847656,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.9350814819335938,
+          "local_zh": -8.589788436889648,
+          "local_foil": -22.48067283630371,
+          "final_zh": -0.1395893096923828,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "fleur",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"fleur\" - 中文: \"",
+      "words": {
+        "FR": "fleur",
+        "DE": "Blume",
+        "EN": "flower",
+        "ZH": "花"
+      },
+      "exact": true,
+      "index": 5,
+      "en_ids": [
+        23153,
+        39853
+      ],
+      "zh_ids": [
+        102185,
+        118111
+      ],
+      "foil": "sun",
+      "foil_ids": [
+        7160,
+        40619
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.3564014434814453,
+        "local_zh": -5.210033416748047,
+        "local_foil": -19.042627334594727,
+        "final_zh": -0.029773712158203125,
+        "top1": true
+      },
+      "relative_norm": 0.02196461148560047,
+      "treatment_local": {
+        "local_en": -4.742725372314453,
+        "local_zh": -5.210058212280273
+      },
+      "reason": null,
+      "max_local_error": 4.38690185546875e-05,
+      "max_zh_shift": 4.38690185546875e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.742725372314453,
+          "local_zh": -5.210058212280273,
+          "local_foil": -19.35040283203125,
+          "final_zh": -0.02631378173828125,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.3564014434814453,
+          "local_zh": -5.210050582885742,
+          "local_foil": -21.81223487854004,
+          "final_zh": -0.02573394775390625,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.3564453125,
+          "local_zh": -5.210077285766602,
+          "local_foil": -19.007991790771484,
+          "final_zh": -0.030286788940429688,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.3563995361328125,
+          "local_zh": -5.210025787353516,
+          "local_foil": -18.947834014892578,
+          "final_zh": -0.03240776062011719,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.356372833251953,
+          "local_zh": -5.210048675537109,
+          "local_foil": -19.099925994873047,
+          "final_zh": -0.029615402221679688,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.356433868408203,
+          "local_zh": -5.21006965637207,
+          "local_foil": -19.01394271850586,
+          "final_zh": -0.030458450317382812,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "pomme",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"pomme\" - 中文: \"",
+      "words": {
+        "FR": "pomme",
+        "DE": "Apfel",
+        "EN": "apple",
+        "ZH": "苹果"
+      },
+      "exact": true,
+      "index": 7,
+      "en_ids": [
+        23182,
+        24149
+      ],
+      "zh_ids": [
+        127392
+      ],
+      "foil": "bread",
+      "foil_ids": [
+        16385,
+        48616
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.377981185913086,
+        "local_zh": -5.824013710021973,
+        "local_foil": -15.011456489562988,
+        "final_zh": -0.6729545593261719,
+        "top1": true
+      },
+      "relative_norm": 0.01887994445860386,
+      "treatment_local": {
+        "local_en": -4.76425838470459,
+        "local_zh": -5.824034690856934
+      },
+      "reason": null,
+      "max_local_error": 2.09808349609375e-05,
+      "max_zh_shift": 2.09808349609375e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.76425838470459,
+          "local_zh": -5.824034690856934,
+          "local_foil": -15.365584373474121,
+          "final_zh": -0.6247844696044922,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.3779945373535156,
+          "local_zh": -5.8240251541137695,
+          "local_foil": -17.208789825439453,
+          "final_zh": -0.5996894836425781,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.3779754638671875,
+          "local_zh": -5.824021339416504,
+          "local_foil": -14.89670181274414,
+          "final_zh": -0.6657276153564453,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.3779783248901367,
+          "local_zh": -5.824006080627441,
+          "local_foil": -14.962719917297363,
+          "final_zh": -0.6554679870605469,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.37796688079834,
+          "local_zh": -5.824010848999023,
+          "local_foil": -15.023155212402344,
+          "final_zh": -0.6515026092529297,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.377976417541504,
+          "local_zh": -5.8240156173706055,
+          "local_foil": -15.041284561157227,
+          "final_zh": -0.6813468933105469,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "oiseau",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"oiseau\" - 中文: \"",
+      "words": {
+        "FR": "oiseau",
+        "DE": "Vogel",
+        "EN": "bird",
+        "ZH": "鸟"
+      },
+      "exact": true,
+      "index": 9,
+      "en_ids": [
+        12224,
+        23414
+      ],
+      "zh_ids": [
+        122654
+      ],
+      "foil": "horse",
+      "foil_ids": [
+        15580,
+        60775
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -1.9288711547851562,
+        "local_zh": -7.87735652923584,
+        "local_foil": -17.561477661132812,
+        "final_zh": -0.3125801086425781,
+        "top1": true
+      },
+      "relative_norm": 0.012250138446688652,
+      "treatment_local": {
+        "local_en": -2.622091293334961,
+        "local_zh": -7.877384185791016
+      },
+      "reason": null,
+      "max_local_error": 7.295608520507812e-05,
+      "max_zh_shift": 2.765655517578125e-05,
+      "arms": {
+        "english": {
+          "local_en": -2.622091293334961,
+          "local_zh": -7.877384185791016,
+          "local_foil": -17.66175651550293,
+          "final_zh": -0.3065967559814453,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.9289093017578125,
+          "local_zh": -7.877338409423828,
+          "local_foil": -18.909456253051758,
+          "final_zh": -0.27433204650878906,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.9289112091064453,
+          "local_zh": -7.877341270446777,
+          "local_foil": -17.5606689453125,
+          "final_zh": -0.30736541748046875,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.9288902282714844,
+          "local_zh": -7.877364158630371,
+          "local_foil": -17.552156448364258,
+          "final_zh": -0.310943603515625,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.9288806915283203,
+          "local_zh": -7.877331733703613,
+          "local_foil": -17.606464385986328,
+          "final_zh": -0.3177642822265625,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.9288749694824219,
+          "local_zh": -7.877342224121094,
+          "local_foil": -17.55413818359375,
+          "final_zh": -0.3153209686279297,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "cheval",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"cheval\" - 中文: \"",
+      "words": {
+        "FR": "cheval",
+        "DE": "Pferd",
+        "EN": "horse",
+        "ZH": "马"
+      },
+      "exact": true,
+      "index": 10,
+      "en_ids": [
+        15580,
+        60775
+      ],
+      "zh_ids": [
+        102283,
+        116610
+      ],
+      "foil": "mouse",
+      "foil_ids": [
+        8814,
+        13540
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -1.750406265258789,
+        "local_zh": -13.765655517578125,
+        "local_foil": -21.85112953186035,
+        "final_zh": -0.2247028350830078,
+        "top1": true
+      },
+      "relative_norm": 0.011753180995583534,
+      "treatment_local": {
+        "local_en": -2.4436302185058594,
+        "local_zh": -13.765735626220703
+      },
+      "reason": null,
+      "max_local_error": 8.0108642578125e-05,
+      "max_zh_shift": 8.0108642578125e-05,
+      "arms": {
+        "english": {
+          "local_en": -2.4436302185058594,
+          "local_zh": -13.765735626220703,
+          "local_foil": -22.1556396484375,
+          "final_zh": -0.2156963348388672,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.7504158020019531,
+          "local_zh": -13.765677452087402,
+          "local_foil": -23.15331268310547,
+          "final_zh": -0.19549942016601562,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.7504138946533203,
+          "local_zh": -13.765676498413086,
+          "local_foil": -21.916105270385742,
+          "final_zh": -0.2203826904296875,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.7504024505615234,
+          "local_zh": -13.765685081481934,
+          "local_foil": -21.87456703186035,
+          "final_zh": -0.2249908447265625,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.7503986358642578,
+          "local_zh": -13.765666961669922,
+          "local_foil": -21.843875885009766,
+          "final_zh": -0.23409271240234375,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.7503776550292969,
+          "local_zh": -13.765660285949707,
+          "local_foil": -21.81486701965332,
+          "final_zh": -0.23156356811523438,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "souris",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"souris\" - 中文: \"",
+      "words": {
+        "FR": "souris",
+        "DE": "Maus",
+        "EN": "mouse",
+        "ZH": "鼠"
+      },
+      "exact": false,
+      "index": 11,
+      "en_ids": [
+        8814,
+        13540
+      ],
+      "zh_ids": [
+        124142
+      ],
+      "foil": "rabbit",
+      "foil_ids": [
+        39824,
+        87445
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.7006587982177734,
+        "local_zh": -6.717851638793945,
+        "local_foil": -5.36701774597168,
+        "final_zh": -3.494757652282715,
+        "top1": false
+      },
+      "relative_norm": 0.00859154388308525,
+      "treatment_local": {
+        "local_en": -4.393828392028809,
+        "local_zh": -6.7178850173950195
+      },
+      "reason": null,
+      "max_local_error": 3.337860107421875e-05,
+      "max_zh_shift": 3.337860107421875e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.393828392028809,
+          "local_zh": -6.7178850173950195,
+          "local_foil": -5.592597961425781,
+          "final_zh": -3.4105005264282227,
+          "top1": false
+        },
+        "foil": {
+          "local_en": -3.7006397247314453,
+          "local_zh": -6.717857360839844,
+          "local_foil": -6.179832458496094,
+          "final_zh": -3.390021324157715,
+          "top1": false
+        },
+        "random_1": {
+          "local_en": -3.70064640045166,
+          "local_zh": -6.717855453491211,
+          "local_foil": -5.352108001708984,
+          "final_zh": -3.491008758544922,
+          "top1": false
+        },
+        "random_2": {
+          "local_en": -3.7006607055664062,
+          "local_zh": -6.717868804931641,
+          "local_foil": -5.376282691955566,
+          "final_zh": -3.501980781555176,
+          "top1": false
+        },
+        "random_3": {
+          "local_en": -3.7006702423095703,
+          "local_zh": -6.7178754806518555,
+          "local_foil": -5.400725364685059,
+          "final_zh": -3.484869956970215,
+          "top1": false
+        },
+        "random_4": {
+          "local_en": -3.7006587982177734,
+          "local_zh": -6.71784782409668,
+          "local_foil": -5.359541893005371,
+          "final_zh": -3.477421760559082,
+          "top1": false
+        }
+      }
+    },
+    {
+      "concept_id": "étoile",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"étoile\" - 中文: \"",
+      "words": {
+        "FR": "étoile",
+        "DE": "Stern",
+        "EN": "star",
+        "ZH": "星"
+      },
+      "exact": true,
+      "index": 14,
+      "en_ids": [
+        6917,
+        12134
+      ],
+      "zh_ids": [
+        78519,
+        115865
+      ],
+      "foil": "cloud",
+      "foil_ids": [
+        9624,
+        12641
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -4.349086761474609,
+        "local_zh": -2.864410400390625,
+        "local_foil": -16.689332962036133,
+        "final_zh": -0.06365203857421875,
+        "top1": true
+      },
+      "relative_norm": 0.00941676739603281,
+      "treatment_local": {
+        "local_en": -5.04222297668457,
+        "local_zh": -2.864389419555664
+      },
+      "reason": null,
+      "max_local_error": 2.288818359375e-05,
+      "max_zh_shift": 2.288818359375e-05,
+      "arms": {
+        "english": {
+          "local_en": -5.04222297668457,
+          "local_zh": -2.864389419555664,
+          "local_foil": -16.70704460144043,
+          "final_zh": -0.061260223388671875,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -4.349065780639648,
+          "local_zh": -2.864400863647461,
+          "local_foil": -17.843448638916016,
+          "final_zh": -0.06083869934082031,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -4.349092483520508,
+          "local_zh": -2.864391326904297,
+          "local_foil": -16.686817169189453,
+          "final_zh": -0.062442779541015625,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -4.349090576171875,
+          "local_zh": -2.864429473876953,
+          "local_foil": -16.673852920532227,
+          "final_zh": -0.06369590759277344,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -4.349088668823242,
+          "local_zh": -2.8643875122070312,
+          "local_foil": -16.719789505004883,
+          "final_zh": -0.06350898742675781,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -4.349086761474609,
+          "local_zh": -2.8644046783447266,
+          "local_foil": -16.701475143432617,
+          "final_zh": -0.0633544921875,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "nuage",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"nuage\" - 中文: \"",
+      "words": {
+        "FR": "nuage",
+        "DE": "Wolke",
+        "EN": "cloud",
+        "ZH": "云"
+      },
+      "exact": true,
+      "index": 15,
+      "en_ids": [
+        9624,
+        12641
+      ],
+      "zh_ids": [
+        103458,
+        115765
+      ],
+      "foil": "rain",
+      "foil_ids": [
+        11422,
+        30193
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -2.294076919555664,
+        "local_zh": -8.413272857666016,
+        "local_foil": -14.15854549407959,
+        "final_zh": -1.1075248718261719,
+        "top1": true
+      },
+      "relative_norm": 0.010627503506839275,
+      "treatment_local": {
+        "local_en": -2.9872055053710938,
+        "local_zh": -8.413267135620117
+      },
+      "reason": null,
+      "max_local_error": 7.2479248046875e-05,
+      "max_zh_shift": 6.4849853515625e-05,
+      "arms": {
+        "english": {
+          "local_en": -2.9872055053710938,
+          "local_zh": -8.413267135620117,
+          "local_foil": -14.23755168914795,
+          "final_zh": -1.0548877716064453,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.2940731048583984,
+          "local_zh": -8.413272857666016,
+          "local_foil": -15.42618179321289,
+          "final_zh": -1.0664596557617188,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.2940521240234375,
+          "local_zh": -8.413284301757812,
+          "local_foil": -14.158157348632812,
+          "final_zh": -1.104848861694336,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.294055938720703,
+          "local_zh": -8.4132080078125,
+          "local_foil": -14.091788291931152,
+          "final_zh": -1.1080551147460938,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.294004440307617,
+          "local_zh": -8.413236618041992,
+          "local_foil": -14.210693359375,
+          "final_zh": -1.0931968688964844,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.2940406799316406,
+          "local_zh": -8.413240432739258,
+          "local_foil": -14.147586822509766,
+          "final_zh": -1.1251564025878906,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "pluie",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"pluie\" - 中文: \"",
+      "words": {
+        "FR": "pluie",
+        "DE": "Regen",
+        "EN": "rain",
+        "ZH": "雨"
+      },
+      "exact": true,
+      "index": 16,
+      "en_ids": [
+        11422,
+        30193
+      ],
+      "zh_ids": [
+        106786
+      ],
+      "foil": "wind",
+      "foil_ids": [
+        10160,
+        19703
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -0.12916946411132812,
+        "local_zh": -7.274909973144531,
+        "local_foil": -11.653899192810059,
+        "final_zh": -0.2954998016357422,
+        "top1": true
+      },
+      "relative_norm": 0.027818944305181503,
+      "treatment_local": {
+        "local_en": -0.822601318359375,
+        "local_zh": -7.275081634521484
+      },
+      "reason": null,
+      "max_local_error": 0.0002846717834472656,
+      "max_zh_shift": 0.000171661376953125,
+      "arms": {
+        "english": {
+          "local_en": -0.822601318359375,
+          "local_zh": -7.275081634521484,
+          "local_foil": -10.815022468566895,
+          "final_zh": -0.4085960388183594,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.12923812866210938,
+          "local_zh": -7.275001525878906,
+          "local_foil": -14.763215065002441,
+          "final_zh": -0.26721954345703125,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.1291656494140625,
+          "local_zh": -7.274940490722656,
+          "local_foil": -11.623974800109863,
+          "final_zh": -0.29827117919921875,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.1291656494140625,
+          "local_zh": -7.274898529052734,
+          "local_foil": -11.582412719726562,
+          "final_zh": -0.2960643768310547,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.12917327880859375,
+          "local_zh": -7.274879455566406,
+          "local_foil": -11.7103853225708,
+          "final_zh": -0.2974834442138672,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.12916946411132812,
+          "local_zh": -7.274866104125977,
+          "local_foil": -11.740710258483887,
+          "final_zh": -0.3023338317871094,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "oiseau",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"oiseau\" - 中文: \"",
+      "words": {
+        "FR": "oiseau",
+        "DE": "Vogel",
+        "EN": "bird",
+        "ZH": "鸟"
+      },
+      "exact": true,
+      "index": 9,
+      "en_ids": [
+        12224,
+        23414
+      ],
+      "zh_ids": [
+        122654
+      ],
+      "foil": "horse",
+      "foil_ids": [
+        15580,
+        60775
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -1.9288711547851562,
+        "local_zh": -7.87735652923584,
+        "local_foil": -17.561477661132812,
+        "final_zh": -0.3125801086425781,
+        "top1": true
+      },
+      "relative_norm": 0.023889807984232903,
+      "treatment_local": {
+        "local_en": -3.3151702880859375,
+        "local_zh": -7.8773651123046875
+      },
+      "reason": null,
+      "max_local_error": 9.1552734375e-05,
+      "max_zh_shift": 6.580352783203125e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.3151702880859375,
+          "local_zh": -7.8773651123046875,
+          "local_foil": -17.778696060180664,
+          "final_zh": -0.2988605499267578,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.9289627075195312,
+          "local_zh": -7.877422332763672,
+          "local_foil": -20.193784713745117,
+          "final_zh": -0.241943359375,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.9289054870605469,
+          "local_zh": -7.877342224121094,
+          "local_foil": -17.55782699584961,
+          "final_zh": -0.30274200439453125,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.9288921356201172,
+          "local_zh": -7.8773698806762695,
+          "local_foil": -17.541248321533203,
+          "final_zh": -0.3097572326660156,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.9288806915283203,
+          "local_zh": -7.877359390258789,
+          "local_foil": -17.64720916748047,
+          "final_zh": -0.3232250213623047,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.9288806915283203,
+          "local_zh": -7.877328872680664,
+          "local_foil": -17.54521369934082,
+          "final_zh": -0.3181877136230469,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "cheval",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"cheval\" - 中文: \"",
+      "words": {
+        "FR": "cheval",
+        "DE": "Pferd",
+        "EN": "horse",
+        "ZH": "马"
+      },
+      "exact": true,
+      "index": 10,
+      "en_ids": [
+        15580,
+        60775
+      ],
+      "zh_ids": [
+        102283,
+        116610
+      ],
+      "foil": "mouse",
+      "foil_ids": [
+        8814,
+        13540
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -1.750406265258789,
+        "local_zh": -13.765655517578125,
+        "local_foil": -21.85112953186035,
+        "final_zh": -0.2247028350830078,
+        "top1": true
+      },
+      "relative_norm": 0.022753005847334862,
+      "treatment_local": {
+        "local_en": -3.136728286743164,
+        "local_zh": -13.765695571899414
+      },
+      "reason": null,
+      "max_local_error": 4.1961669921875e-05,
+      "max_zh_shift": 4.00543212890625e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.136728286743164,
+          "local_zh": -13.765695571899414,
+          "local_foil": -22.464399337768555,
+          "final_zh": -0.20604324340820312,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.7504100799560547,
+          "local_zh": -13.765676498413086,
+          "local_foil": -24.366777420043945,
+          "final_zh": -0.17186355590820312,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.7504043579101562,
+          "local_zh": -13.765670776367188,
+          "local_foil": -21.97492218017578,
+          "final_zh": -0.2166919708251953,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.7503643035888672,
+          "local_zh": -13.765626907348633,
+          "local_foil": -21.894506454467773,
+          "final_zh": -0.22566795349121094,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.7503910064697266,
+          "local_zh": -13.76565170288086,
+          "local_foil": -21.835098266601562,
+          "final_zh": -0.2434978485107422,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.7503890991210938,
+          "local_zh": -13.765645027160645,
+          "local_foil": -21.778980255126953,
+          "final_zh": -0.2386474609375,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "souris",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"souris\" - 中文: \"",
+      "words": {
+        "FR": "souris",
+        "DE": "Maus",
+        "EN": "mouse",
+        "ZH": "鼠"
+      },
+      "exact": false,
+      "index": 11,
+      "en_ids": [
+        8814,
+        13540
+      ],
+      "zh_ids": [
+        124142
+      ],
+      "foil": "rabbit",
+      "foil_ids": [
+        39824,
+        87445
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.7006587982177734,
+        "local_zh": -6.717851638793945,
+        "local_foil": -5.36701774597168,
+        "final_zh": -3.494757652282715,
+        "top1": false
+      },
+      "relative_norm": 0.01706078089773655,
+      "treatment_local": {
+        "local_en": -5.086956024169922,
+        "local_zh": -6.717896461486816
+      },
+      "reason": null,
+      "max_local_error": 5.91278076171875e-05,
+      "max_zh_shift": 5.91278076171875e-05,
+      "arms": {
+        "english": {
+          "local_en": -5.086956024169922,
+          "local_zh": -6.717896461486816,
+          "local_foil": -5.829228401184082,
+          "final_zh": -3.324295997619629,
+          "top1": false
+        },
+        "foil": {
+          "local_en": -3.7006731033325195,
+          "local_zh": -6.7179107666015625,
+          "local_foil": -6.983989715576172,
+          "final_zh": -3.286041259765625,
+          "top1": false
+        },
+        "random_1": {
+          "local_en": -3.7006521224975586,
+          "local_zh": -6.717861175537109,
+          "local_foil": -5.337277412414551,
+          "final_zh": -3.4871578216552734,
+          "top1": false
+        },
+        "random_2": {
+          "local_en": -3.7006635665893555,
+          "local_zh": -6.717870712280273,
+          "local_foil": -5.385272026062012,
+          "final_zh": -3.509176254272461,
+          "top1": false
+        },
+        "random_3": {
+          "local_en": -3.7006587982177734,
+          "local_zh": -6.717870712280273,
+          "local_foil": -5.433835983276367,
+          "final_zh": -3.475069999694824,
+          "top1": false
+        },
+        "random_4": {
+          "local_en": -3.7006607055664062,
+          "local_zh": -6.717874526977539,
+          "local_foil": -5.351980209350586,
+          "final_zh": -3.460537910461426,
+          "top1": false
+        }
+      }
+    },
+    {
+      "concept_id": "étoile",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"étoile\" - 中文: \"",
+      "words": {
+        "FR": "étoile",
+        "DE": "Stern",
+        "EN": "star",
+        "ZH": "星"
+      },
+      "exact": true,
+      "index": 14,
+      "en_ids": [
+        6917,
+        12134
+      ],
+      "zh_ids": [
+        78519,
+        115865
+      ],
+      "foil": "cloud",
+      "foil_ids": [
+        9624,
+        12641
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -4.349086761474609,
+        "local_zh": -2.864410400390625,
+        "local_foil": -16.689332962036133,
+        "final_zh": -0.06365203857421875,
+        "top1": true
+      },
+      "relative_norm": 0.018770135939121246,
+      "treatment_local": {
+        "local_en": -5.73536491394043,
+        "local_zh": -2.8643798828125
+      },
+      "reason": null,
+      "max_local_error": 3.4332275390625e-05,
+      "max_zh_shift": 3.4332275390625e-05,
+      "arms": {
+        "english": {
+          "local_en": -5.73536491394043,
+          "local_zh": -2.8643798828125,
+          "local_foil": -16.73004150390625,
+          "final_zh": -0.059040069580078125,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -4.349084854125977,
+          "local_zh": -2.864391326904297,
+          "local_foil": -18.99806785583496,
+          "final_zh": -0.05798912048339844,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -4.349058151245117,
+          "local_zh": -2.8643760681152344,
+          "local_foil": -16.682992935180664,
+          "final_zh": -0.06126594543457031,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -4.349058151245117,
+          "local_zh": -2.8643951416015625,
+          "local_foil": -16.657081604003906,
+          "final_zh": -0.06372261047363281,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -4.349061965942383,
+          "local_zh": -2.8644180297851562,
+          "local_foil": -16.74863052368164,
+          "final_zh": -0.063385009765625,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -4.3490753173828125,
+          "local_zh": -2.8643798828125,
+          "local_foil": -16.71221923828125,
+          "final_zh": -0.06308555603027344,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "nuage",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"nuage\" - 中文: \"",
+      "words": {
+        "FR": "nuage",
+        "DE": "Wolke",
+        "EN": "cloud",
+        "ZH": "云"
+      },
+      "exact": true,
+      "index": 15,
+      "en_ids": [
+        9624,
+        12641
+      ],
+      "zh_ids": [
+        103458,
+        115765
+      ],
+      "foil": "rain",
+      "foil_ids": [
+        11422,
+        30193
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -2.294076919555664,
+        "local_zh": -8.413272857666016,
+        "local_foil": -14.15854549407959,
+        "final_zh": -1.1075248718261719,
+        "top1": true
+      },
+      "relative_norm": 0.020938165485858917,
+      "treatment_local": {
+        "local_en": -3.680265426635742,
+        "local_zh": -8.413219451904297
+      },
+      "reason": null,
+      "max_local_error": 0.00010585784912109375,
+      "max_zh_shift": 7.05718994140625e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.680265426635742,
+          "local_zh": -8.413219451904297,
+          "local_foil": -14.327524185180664,
+          "final_zh": -1.0053062438964844,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.2940006256103516,
+          "local_zh": -8.413217544555664,
+          "local_foil": -16.648963928222656,
+          "final_zh": -1.0281791687011719,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.2940540313720703,
+          "local_zh": -8.413213729858398,
+          "local_foil": -14.156697273254395,
+          "final_zh": -1.1023635864257812,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.2940311431884766,
+          "local_zh": -8.413202285766602,
+          "local_foil": -14.025962829589844,
+          "final_zh": -1.1090316772460938,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.2940292358398438,
+          "local_zh": -8.413238525390625,
+          "local_foil": -14.260171890258789,
+          "final_zh": -1.0797653198242188,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.2940025329589844,
+          "local_zh": -8.413232803344727,
+          "local_foil": -14.13587474822998,
+          "final_zh": -1.1427440643310547,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "pluie",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"pluie\" - 中文: \"",
+      "words": {
+        "FR": "pluie",
+        "DE": "Regen",
+        "EN": "rain",
+        "ZH": "雨"
+      },
+      "exact": true,
+      "index": 16,
+      "en_ids": [
+        11422,
+        30193
+      ],
+      "zh_ids": [
+        106786
+      ],
+      "foil": "wind",
+      "foil_ids": [
+        10160,
+        19703
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -0.12916946411132812,
+        "local_zh": -7.274909973144531,
+        "local_foil": -11.653899192810059,
+        "final_zh": -0.2954998016357422,
+        "top1": true
+      },
+      "relative_norm": 0.038979873061180115,
+      "treatment_local": {
+        "local_en": -1.5154533386230469,
+        "local_zh": -7.274899482727051
+      },
+      "reason": null,
+      "max_local_error": 0.0002651214599609375,
+      "max_zh_shift": 0.0002651214599609375,
+      "arms": {
+        "english": {
+          "local_en": -1.5154533386230469,
+          "local_zh": -7.274899482727051,
+          "local_foil": -10.791914939880371,
+          "final_zh": -0.42236328125,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.12941932678222656,
+          "local_zh": -7.275175094604492,
+          "local_foil": -16.011943817138672,
+          "final_zh": -0.2572803497314453,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.12916946411132812,
+          "local_zh": -7.274911880493164,
+          "local_foil": -11.610414505004883,
+          "final_zh": -0.2998676300048828,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.12917327880859375,
+          "local_zh": -7.274908065795898,
+          "local_foil": -11.552377700805664,
+          "final_zh": -0.2970237731933594,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.1291656494140625,
+          "local_zh": -7.274921417236328,
+          "local_foil": -11.731587409973145,
+          "final_zh": -0.29830360412597656,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.12917137145996094,
+          "local_zh": -7.274908065795898,
+          "local_foil": -11.774153709411621,
+          "final_zh": -0.30521202087402344,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "vent",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"vent\" - 中文: \"",
+      "words": {
+        "FR": "vent",
+        "DE": "Wind",
+        "EN": "wind",
+        "ZH": "风"
+      },
+      "exact": true,
+      "index": 17,
+      "en_ids": [
+        10160,
+        19703
+      ],
+      "zh_ids": [
+        103125
+      ],
+      "foil": "sea",
+      "foil_ids": [
+        9581,
+        37541
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -0.18978309631347656,
+        "local_zh": -7.975034713745117,
+        "local_foil": -17.99616241455078,
+        "final_zh": -0.07174110412597656,
+        "top1": true
+      },
+      "relative_norm": 0.0245196670293808,
+      "treatment_local": {
+        "local_en": -0.8830070495605469,
+        "local_zh": -7.975106239318848
+      },
+      "reason": null,
+      "max_local_error": 7.677078247070312e-05,
+      "max_zh_shift": 7.152557373046875e-05,
+      "arms": {
+        "english": {
+          "local_en": -0.8830070495605469,
+          "local_zh": -7.975106239318848,
+          "local_foil": -17.48076820373535,
+          "final_zh": -0.08630943298339844,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.18979454040527344,
+          "local_zh": -7.975053787231445,
+          "local_foil": -20.925981521606445,
+          "final_zh": -0.05917167663574219,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.18978309631347656,
+          "local_zh": -7.975029945373535,
+          "local_foil": -18.01569366455078,
+          "final_zh": -0.07300376892089844,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.18977928161621094,
+          "local_zh": -7.97504997253418,
+          "local_foil": -17.914966583251953,
+          "final_zh": -0.07339286804199219,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.18978118896484375,
+          "local_zh": -7.975055694580078,
+          "local_foil": -18.030136108398438,
+          "final_zh": -0.07326126098632812,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.1897869110107422,
+          "local_zh": -7.975022315979004,
+          "local_foil": -18.003856658935547,
+          "final_zh": -0.07402610778808594,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "mer",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"mer\" - 中文: \"",
+      "words": {
+        "FR": "mer",
+        "DE": "Meer",
+        "EN": "sea",
+        "ZH": "海"
+      },
+      "exact": true,
+      "index": 18,
+      "en_ids": [
+        9581,
+        37541
+      ],
+      "zh_ids": [
+        56235,
+        109283
+      ],
+      "foil": "river",
+      "foil_ids": [
+        5586,
+        15140
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -2.561685562133789,
+        "local_zh": -6.834627151489258,
+        "local_foil": -15.09575080871582,
+        "final_zh": -0.018350601196289062,
+        "top1": true
+      },
+      "relative_norm": 0.008576514199376106,
+      "treatment_local": {
+        "local_en": -3.254863739013672,
+        "local_zh": -6.83465576171875
+      },
+      "reason": null,
+      "max_local_error": 6.866455078125e-05,
+      "max_zh_shift": 5.340576171875e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.254863739013672,
+          "local_zh": -6.83465576171875,
+          "local_foil": -15.231972694396973,
+          "final_zh": -0.017515182495117188,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.561737060546875,
+          "local_zh": -6.834680557250977,
+          "local_foil": -16.009765625,
+          "final_zh": -0.016767501831054688,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.561676025390625,
+          "local_zh": -6.83465576171875,
+          "local_foil": -15.117587089538574,
+          "final_zh": -0.018095016479492188,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.5617542266845703,
+          "local_zh": -6.834629058837891,
+          "local_foil": -15.096904754638672,
+          "final_zh": -0.018253326416015625,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.56170654296875,
+          "local_zh": -6.834629058837891,
+          "local_foil": -15.075064659118652,
+          "final_zh": -0.018255233764648438,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.561685562133789,
+          "local_zh": -6.834600448608398,
+          "local_foil": -15.139269828796387,
+          "final_zh": -0.018365859985351562,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "rivière",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"rivière\" - 中文: \"",
+      "words": {
+        "FR": "rivière",
+        "DE": "Fluss",
+        "EN": "river",
+        "ZH": "河"
+      },
+      "exact": true,
+      "index": 19,
+      "en_ids": [
+        5586,
+        15140
+      ],
+      "zh_ids": [
+        103232,
+        111463
+      ],
+      "foil": "stone",
+      "foil_ids": [
+        9998,
+        11046
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -0.9815998077392578,
+        "local_zh": -8.322137832641602,
+        "local_foil": -18.971296310424805,
+        "final_zh": -0.26502037048339844,
+        "top1": true
+      },
+      "relative_norm": 0.01077435351908207,
+      "treatment_local": {
+        "local_en": -1.6747779846191406,
+        "local_zh": -8.322141647338867
+      },
+      "reason": null,
+      "max_local_error": 3.0994415283203125e-05,
+      "max_zh_shift": 2.193450927734375e-05,
+      "arms": {
+        "english": {
+          "local_en": -1.6747779846191406,
+          "local_zh": -8.322141647338867,
+          "local_foil": -18.904644012451172,
+          "final_zh": -0.24628257751464844,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.9816074371337891,
+          "local_zh": -8.322129249572754,
+          "local_foil": -20.185983657836914,
+          "final_zh": -0.2564888000488281,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.9816169738769531,
+          "local_zh": -8.32213020324707,
+          "local_foil": -18.993013381958008,
+          "final_zh": -0.2635478973388672,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.981597900390625,
+          "local_zh": -8.322138786315918,
+          "local_foil": -18.96360969543457,
+          "final_zh": -0.26830101013183594,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.9816131591796875,
+          "local_zh": -8.322139739990234,
+          "local_foil": -19.018640518188477,
+          "final_zh": -0.2654304504394531,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.9816131591796875,
+          "local_zh": -8.322115898132324,
+          "local_foil": -18.991073608398438,
+          "final_zh": -0.2584953308105469,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "porte",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"porte\" - 中文: \"",
+      "words": {
+        "FR": "porte",
+        "DE": "Tür",
+        "EN": "door",
+        "ZH": "门"
+      },
+      "exact": true,
+      "index": 21,
+      "en_ids": [
+        6134,
+        11020
+      ],
+      "zh_ids": [
+        65789
+      ],
+      "foil": "window",
+      "foil_ids": [
+        3321,
+        5624
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -6.0972795486450195,
+        "local_zh": -7.211007118225098,
+        "local_foil": -10.342394828796387,
+        "final_zh": -1.4428377151489258,
+        "top1": true
+      },
+      "relative_norm": 0.007482883054763079,
+      "treatment_local": {
+        "local_en": -6.790432929992676,
+        "local_zh": -7.211016654968262
+      },
+      "reason": null,
+      "max_local_error": 1.049041748046875e-05,
+      "max_zh_shift": 9.5367431640625e-06,
+      "arms": {
+        "english": {
+          "local_en": -6.790432929992676,
+          "local_zh": -7.211016654968262,
+          "local_foil": -10.462716102600098,
+          "final_zh": -1.4328155517578125,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -6.097289085388184,
+          "local_zh": -7.211009502410889,
+          "local_foil": -11.07486629486084,
+          "final_zh": -1.4518804550170898,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -6.097280502319336,
+          "local_zh": -7.211006164550781,
+          "local_foil": -10.302371978759766,
+          "final_zh": -1.4344902038574219,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -6.0972900390625,
+          "local_zh": -7.211007118225098,
+          "local_foil": -10.350228309631348,
+          "final_zh": -1.431471824645996,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -6.097282409667969,
+          "local_zh": -7.2110066413879395,
+          "local_foil": -10.344244003295898,
+          "final_zh": -1.4304628372192383,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -6.097283363342285,
+          "local_zh": -7.211004734039307,
+          "local_foil": -10.313382148742676,
+          "final_zh": -1.442011833190918,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "chien",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Hund\" - 中文: \"",
+      "words": {
+        "FR": "chien",
+        "DE": "Hund",
+        "EN": "dog",
+        "ZH": "狗"
+      },
+      "exact": true,
+      "index": 25,
+      "en_ids": [
+        5679,
+        18964
+      ],
+      "zh_ids": [
+        117513
+      ],
+      "foil": "cat",
+      "foil_ids": [
+        4719,
+        8415
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.435840606689453,
+        "local_zh": -4.678684234619141,
+        "local_foil": -11.668306350708008,
+        "final_zh": -0.3985595703125,
+        "top1": true
+      },
+      "relative_norm": 0.01029670424759388,
+      "treatment_local": {
+        "local_en": -4.128946304321289,
+        "local_zh": -4.678670883178711
+      },
+      "reason": null,
+      "max_local_error": 5.14984130859375e-05,
+      "max_zh_shift": 1.9073486328125e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.128946304321289,
+          "local_zh": -4.678670883178711,
+          "local_foil": -11.924362182617188,
+          "final_zh": -0.3808422088623047,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.435802459716797,
+          "local_zh": -4.678678512573242,
+          "local_foil": -12.835268020629883,
+          "final_zh": -0.35650634765625,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.435789108276367,
+          "local_zh": -4.6786651611328125,
+          "local_foil": -11.645329475402832,
+          "final_zh": -0.3976421356201172,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.435800552368164,
+          "local_zh": -4.678667068481445,
+          "local_foil": -11.6470947265625,
+          "final_zh": -0.39729881286621094,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.435821533203125,
+          "local_zh": -4.678670883178711,
+          "local_foil": -11.671122550964355,
+          "final_zh": -0.40423011779785156,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.435821533203125,
+          "local_zh": -4.678684234619141,
+          "local_foil": -11.666197776794434,
+          "final_zh": -0.3975830078125,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "chat",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Katze\" - 中文: \"",
+      "words": {
+        "FR": "chat",
+        "DE": "Katze",
+        "EN": "cat",
+        "ZH": "猫"
+      },
+      "exact": true,
+      "index": 26,
+      "en_ids": [
+        4719,
+        8415
+      ],
+      "zh_ids": [
+        108429
+      ],
+      "foil": "fish",
+      "foil_ids": [
+        7795,
+        18668
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.8553314208984375,
+        "local_zh": -5.2530927658081055,
+        "local_foil": -7.438141822814941,
+        "final_zh": -0.20812416076660156,
+        "top1": true
+      },
+      "relative_norm": 0.00966982077807188,
+      "treatment_local": {
+        "local_en": -4.548467636108398,
+        "local_zh": -5.253074645996094
+      },
+      "reason": null,
+      "max_local_error": 2.86102294921875e-05,
+      "max_zh_shift": 2.86102294921875e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.548467636108398,
+          "local_zh": -5.253074645996094,
+          "local_foil": -7.524557113647461,
+          "final_zh": -0.1952838897705078,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.8553199768066406,
+          "local_zh": -5.253083229064941,
+          "local_foil": -8.562889099121094,
+          "final_zh": -0.19306564331054688,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.8553218841552734,
+          "local_zh": -5.253064155578613,
+          "local_foil": -7.446941375732422,
+          "final_zh": -0.2046947479248047,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.8553314208984375,
+          "local_zh": -5.253089904785156,
+          "local_foil": -7.426724433898926,
+          "final_zh": -0.2069244384765625,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.8553409576416016,
+          "local_zh": -5.253103256225586,
+          "local_foil": -7.370532989501953,
+          "final_zh": -0.20994186401367188,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.855325698852539,
+          "local_zh": -5.253068923950195,
+          "local_foil": -7.491985321044922,
+          "final_zh": -0.20583534240722656,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "vent",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"vent\" - 中文: \"",
+      "words": {
+        "FR": "vent",
+        "DE": "Wind",
+        "EN": "wind",
+        "ZH": "风"
+      },
+      "exact": true,
+      "index": 17,
+      "en_ids": [
+        10160,
+        19703
+      ],
+      "zh_ids": [
+        103125
+      ],
+      "foil": "sea",
+      "foil_ids": [
+        9581,
+        37541
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -0.18978309631347656,
+        "local_zh": -7.975034713745117,
+        "local_foil": -17.99616241455078,
+        "final_zh": -0.07174110412597656,
+        "top1": true
+      },
+      "relative_norm": 0.035771921277046204,
+      "treatment_local": {
+        "local_en": -1.576395034790039,
+        "local_zh": -7.975399017333984
+      },
+      "reason": null,
+      "max_local_error": 0.0003643035888671875,
+      "max_zh_shift": 0.0003643035888671875,
+      "arms": {
+        "english": {
+          "local_en": -1.576395034790039,
+          "local_zh": -7.975399017333984,
+          "local_foil": -17.474695205688477,
+          "final_zh": -0.08511734008789062,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.18982696533203125,
+          "local_zh": -7.975103378295898,
+          "local_foil": -22.255388259887695,
+          "final_zh": -0.05428886413574219,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.18977928161621094,
+          "local_zh": -7.975052833557129,
+          "local_foil": -18.022104263305664,
+          "final_zh": -0.07364082336425781,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.18978500366210938,
+          "local_zh": -7.9750213623046875,
+          "local_foil": -17.874876022338867,
+          "final_zh": -0.0743255615234375,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.18978118896484375,
+          "local_zh": -7.975057601928711,
+          "local_foil": -18.042634963989258,
+          "final_zh": -0.07405853271484375,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.18978309631347656,
+          "local_zh": -7.975041389465332,
+          "local_foil": -18.004878997802734,
+          "final_zh": -0.07522201538085938,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "mer",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"mer\" - 中文: \"",
+      "words": {
+        "FR": "mer",
+        "DE": "Meer",
+        "EN": "sea",
+        "ZH": "海"
+      },
+      "exact": true,
+      "index": 18,
+      "en_ids": [
+        9581,
+        37541
+      ],
+      "zh_ids": [
+        56235,
+        109283
+      ],
+      "foil": "river",
+      "foil_ids": [
+        5586,
+        15140
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -2.561685562133789,
+        "local_zh": -6.834627151489258,
+        "local_foil": -15.09575080871582,
+        "final_zh": -0.018350601196289062,
+        "top1": true
+      },
+      "relative_norm": 0.01690959744155407,
+      "treatment_local": {
+        "local_en": -3.9480361938476562,
+        "local_zh": -6.83464241027832
+      },
+      "reason": null,
+      "max_local_error": 5.626678466796875e-05,
+      "max_zh_shift": 2.47955322265625e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.9480361938476562,
+          "local_zh": -6.83464241027832,
+          "local_foil": -15.38638687133789,
+          "final_zh": -0.016613006591796875,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.5617141723632812,
+          "local_zh": -6.834629058837891,
+          "local_foil": -16.896217346191406,
+          "final_zh": -0.015413284301757812,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.561737060546875,
+          "local_zh": -6.834629058837891,
+          "local_foil": -15.137920379638672,
+          "final_zh": -0.017856597900390625,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.561735153198242,
+          "local_zh": -6.834651947021484,
+          "local_foil": -15.097112655639648,
+          "final_zh": -0.018175125122070312,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.561687469482422,
+          "local_zh": -6.83460807800293,
+          "local_foil": -15.054134368896484,
+          "final_zh": -0.018178939819335938,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.5617198944091797,
+          "local_zh": -6.8346405029296875,
+          "local_foil": -15.180685043334961,
+          "final_zh": -0.018404006958007812,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "rivière",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"rivière\" - 中文: \"",
+      "words": {
+        "FR": "rivière",
+        "DE": "Fluss",
+        "EN": "river",
+        "ZH": "河"
+      },
+      "exact": true,
+      "index": 19,
+      "en_ids": [
+        5586,
+        15140
+      ],
+      "zh_ids": [
+        103232,
+        111463
+      ],
+      "foil": "stone",
+      "foil_ids": [
+        9998,
+        11046
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -0.9815998077392578,
+        "local_zh": -8.322137832641602,
+        "local_foil": -18.971296310424805,
+        "final_zh": -0.26502037048339844,
+        "top1": true
+      },
+      "relative_norm": 0.01968807354569435,
+      "treatment_local": {
+        "local_en": -2.3679885864257812,
+        "local_zh": -8.322219848632812
+      },
+      "reason": null,
+      "max_local_error": 9.441375732421875e-05,
+      "max_zh_shift": 8.20159912109375e-05,
+      "arms": {
+        "english": {
+          "local_en": -2.3679885864257812,
+          "local_zh": -8.322219848632812,
+          "local_foil": -18.976917266845703,
+          "final_zh": -0.22294044494628906,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.9816322326660156,
+          "local_zh": -8.322138786315918,
+          "local_foil": -21.186185836791992,
+          "final_zh": -0.2496967315673828,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.9816036224365234,
+          "local_zh": -8.32213306427002,
+          "local_foil": -19.009645462036133,
+          "final_zh": -0.26244354248046875,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.9816093444824219,
+          "local_zh": -8.322134017944336,
+          "local_foil": -18.95595932006836,
+          "final_zh": -0.27114295959472656,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.9815902709960938,
+          "local_zh": -8.3221435546875,
+          "local_foil": -19.05626106262207,
+          "final_zh": -0.2658653259277344,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.9816055297851562,
+          "local_zh": -8.3221435546875,
+          "local_foil": -19.006057739257812,
+          "final_zh": -0.2533416748046875,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "porte",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"porte\" - 中文: \"",
+      "words": {
+        "FR": "porte",
+        "DE": "Tür",
+        "EN": "door",
+        "ZH": "门"
+      },
+      "exact": true,
+      "index": 21,
+      "en_ids": [
+        6134,
+        11020
+      ],
+      "zh_ids": [
+        65789
+      ],
+      "foil": "window",
+      "foil_ids": [
+        3321,
+        5624
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -6.0972795486450195,
+        "local_zh": -7.211007118225098,
+        "local_foil": -10.342394828796387,
+        "final_zh": -1.4428377151489258,
+        "top1": true
+      },
+      "relative_norm": 0.01495407149195671,
+      "treatment_local": {
+        "local_en": -7.483578681945801,
+        "local_zh": -7.21100378036499
+      },
+      "reason": null,
+      "max_local_error": 8.58306884765625e-06,
+      "max_zh_shift": 6.198883056640625e-06,
+      "arms": {
+        "english": {
+          "local_en": -7.483578681945801,
+          "local_zh": -7.21100378036499,
+          "local_foil": -10.584364891052246,
+          "final_zh": -1.4253339767456055,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -6.097271919250488,
+          "local_zh": -7.211007595062256,
+          "local_foil": -11.80558967590332,
+          "final_zh": -1.4616661071777344,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -6.097280502319336,
+          "local_zh": -7.211003303527832,
+          "local_foil": -10.262439727783203,
+          "final_zh": -1.4260730743408203,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -6.097288131713867,
+          "local_zh": -7.211012840270996,
+          "local_foil": -10.358120918273926,
+          "final_zh": -1.4202556610107422,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -6.097284317016602,
+          "local_zh": -7.211013317108154,
+          "local_foil": -10.346156120300293,
+          "final_zh": -1.4182920455932617,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -6.097288131713867,
+          "local_zh": -7.211005210876465,
+          "local_foil": -10.284452438354492,
+          "final_zh": -1.441122055053711,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "chien",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Hund\" - 中文: \"",
+      "words": {
+        "FR": "chien",
+        "DE": "Hund",
+        "EN": "dog",
+        "ZH": "狗"
+      },
+      "exact": true,
+      "index": 25,
+      "en_ids": [
+        5679,
+        18964
+      ],
+      "zh_ids": [
+        117513
+      ],
+      "foil": "cat",
+      "foil_ids": [
+        4719,
+        8415
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.435840606689453,
+        "local_zh": -4.678684234619141,
+        "local_foil": -11.668306350708008,
+        "final_zh": -0.3985595703125,
+        "top1": true
+      },
+      "relative_norm": 0.02046382986009121,
+      "treatment_local": {
+        "local_en": -4.82209587097168,
+        "local_zh": -4.678680419921875
+      },
+      "reason": null,
+      "max_local_error": 5.14984130859375e-05,
+      "max_zh_shift": 3.4332275390625e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.82209587097168,
+          "local_zh": -4.678680419921875,
+          "local_foil": -12.181340217590332,
+          "final_zh": -0.3635292053222656,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.435792922973633,
+          "local_zh": -4.678684234619141,
+          "local_foil": -13.98827075958252,
+          "final_zh": -0.3193492889404297,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.435789108276367,
+          "local_zh": -4.67864990234375,
+          "local_foil": -11.621724128723145,
+          "final_zh": -0.39690589904785156,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.435840606689453,
+          "local_zh": -4.678672790527344,
+          "local_foil": -11.625104904174805,
+          "final_zh": -0.39630126953125,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.435831069946289,
+          "local_zh": -4.678680419921875,
+          "local_foil": -11.672990798950195,
+          "final_zh": -0.4099388122558594,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.435819625854492,
+          "local_zh": -4.678672790527344,
+          "local_foil": -11.663141250610352,
+          "final_zh": -0.39684295654296875,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "chat",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Katze\" - 中文: \"",
+      "words": {
+        "FR": "chat",
+        "DE": "Katze",
+        "EN": "cat",
+        "ZH": "猫"
+      },
+      "exact": true,
+      "index": 26,
+      "en_ids": [
+        4719,
+        8415
+      ],
+      "zh_ids": [
+        108429
+      ],
+      "foil": "fish",
+      "foil_ids": [
+        7795,
+        18668
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.8553314208984375,
+        "local_zh": -5.2530927658081055,
+        "local_foil": -7.438141822814941,
+        "final_zh": -0.20812416076660156,
+        "top1": true
+      },
+      "relative_norm": 0.019240129739046097,
+      "treatment_local": {
+        "local_en": -5.2416181564331055,
+        "local_zh": -5.253066062927246
+      },
+      "reason": null,
+      "max_local_error": 3.0517578125e-05,
+      "max_zh_shift": 3.0517578125e-05,
+      "arms": {
+        "english": {
+          "local_en": -5.2416181564331055,
+          "local_zh": -5.253066062927246,
+          "local_foil": -7.614795684814453,
+          "final_zh": -0.18342971801757812,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.8553199768066406,
+          "local_zh": -5.2530622482299805,
+          "local_foil": -9.677364349365234,
+          "final_zh": -0.17922592163085938,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.855318069458008,
+          "local_zh": -5.253066062927246,
+          "local_foil": -7.455204963684082,
+          "final_zh": -0.20145606994628906,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.8553104400634766,
+          "local_zh": -5.253087043762207,
+          "local_foil": -7.414724349975586,
+          "final_zh": -0.2057971954345703,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.855318069458008,
+          "local_zh": -5.253079414367676,
+          "local_foil": -7.303043365478516,
+          "final_zh": -0.21187210083007812,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.8553237915039062,
+          "local_zh": -5.253090858459473,
+          "local_foil": -7.544650077819824,
+          "final_zh": -0.2035694122314453,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "poisson",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Fisch\" - 中文: \"",
+      "words": {
+        "FR": "poisson",
+        "DE": "Fisch",
+        "EN": "fish",
+        "ZH": "鱼"
+      },
+      "exact": true,
+      "index": 27,
+      "en_ids": [
+        7795,
+        18668
+      ],
+      "zh_ids": [
+        112101
+      ],
+      "foil": "tree",
+      "foil_ids": [
+        5021,
+        9528
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -0.08069419860839844,
+        "local_zh": -9.26347541809082,
+        "local_foil": -24.132558822631836,
+        "final_zh": -0.1553325653076172,
+        "top1": true
+      },
+      "relative_norm": 0.034768953919410706,
+      "treatment_local": {
+        "local_en": -0.7738437652587891,
+        "local_zh": -9.263505935668945
+      },
+      "reason": null,
+      "max_local_error": 3.62396240234375e-05,
+      "max_zh_shift": 3.62396240234375e-05,
+      "arms": {
+        "english": {
+          "local_en": -0.7738437652587891,
+          "local_zh": -9.263505935668945,
+          "local_foil": -23.40582275390625,
+          "final_zh": -0.19188880920410156,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.08069992065429688,
+          "local_zh": -9.263511657714844,
+          "local_foil": -28.333934783935547,
+          "final_zh": -0.1259307861328125,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.08069229125976562,
+          "local_zh": -9.263496398925781,
+          "local_foil": -23.946882247924805,
+          "final_zh": -0.15592575073242188,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.08069610595703125,
+          "local_zh": -9.263450622558594,
+          "local_foil": -24.33547019958496,
+          "final_zh": -0.1605224609375,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.08069610595703125,
+          "local_zh": -9.26347541809082,
+          "local_foil": -24.076032638549805,
+          "final_zh": -0.15499496459960938,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.08069610595703125,
+          "local_zh": -9.263481140136719,
+          "local_foil": -24.112375259399414,
+          "final_zh": -0.15403366088867188,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "arbre",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Baum\" - 中文: \"",
+      "words": {
+        "FR": "arbre",
+        "DE": "Baum",
+        "EN": "tree",
+        "ZH": "树"
+      },
+      "exact": true,
+      "index": 28,
+      "en_ids": [
+        5021,
+        9528
+      ],
+      "zh_ids": [
+        110712
+      ],
+      "foil": "flower",
+      "foil_ids": [
+        23153,
+        39853
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -2.4223499298095703,
+        "local_zh": -9.430091857910156,
+        "local_foil": -21.960908889770508,
+        "final_zh": -0.1723155975341797,
+        "top1": true
+      },
+      "relative_norm": 0.01111365482211113,
+      "treatment_local": {
+        "local_en": -3.115467071533203,
+        "local_zh": -9.430059432983398
+      },
+      "reason": null,
+      "max_local_error": 6.29425048828125e-05,
+      "max_zh_shift": 4.9591064453125e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.115467071533203,
+          "local_zh": -9.430059432983398,
+          "local_foil": -22.17607879638672,
+          "final_zh": -0.16994285583496094,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.4223060607910156,
+          "local_zh": -9.4300537109375,
+          "local_foil": -23.22931671142578,
+          "final_zh": -0.15007972717285156,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.4222984313964844,
+          "local_zh": -9.430042266845703,
+          "local_foil": -21.986007690429688,
+          "final_zh": -0.17159652709960938,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.422334671020508,
+          "local_zh": -9.430072784423828,
+          "local_foil": -21.980873107910156,
+          "final_zh": -0.1744537353515625,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.4223060607910156,
+          "local_zh": -9.430051803588867,
+          "local_foil": -21.96746063232422,
+          "final_zh": -0.17009735107421875,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.4222869873046875,
+          "local_zh": -9.430084228515625,
+          "local_foil": -21.936620712280273,
+          "final_zh": -0.17781639099121094,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "fleur",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Blume\" - 中文: \"",
+      "words": {
+        "FR": "fleur",
+        "DE": "Blume",
+        "EN": "flower",
+        "ZH": "花"
+      },
+      "exact": true,
+      "index": 29,
+      "en_ids": [
+        23153,
+        39853
+      ],
+      "zh_ids": [
+        102185,
+        118111
+      ],
+      "foil": "sun",
+      "foil_ids": [
+        7160,
+        40619
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.055591583251953,
+        "local_zh": -5.060155868530273,
+        "local_foil": -17.211944580078125,
+        "final_zh": -0.044986724853515625,
+        "top1": true
+      },
+      "relative_norm": 0.011165514588356018,
+      "treatment_local": {
+        "local_en": -3.7487850189208984,
+        "local_zh": -5.060201644897461
+      },
+      "reason": null,
+      "max_local_error": 6.866455078125e-05,
+      "max_zh_shift": 4.57763671875e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.7487850189208984,
+          "local_zh": -5.060201644897461,
+          "local_foil": -17.339998245239258,
+          "final_zh": -0.04217529296875,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.055593490600586,
+          "local_zh": -5.060140609741211,
+          "local_foil": -18.640371322631836,
+          "final_zh": -0.041927337646484375,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.055591583251953,
+          "local_zh": -5.060173034667969,
+          "local_foil": -17.183822631835938,
+          "final_zh": -0.04680442810058594,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.055614471435547,
+          "local_zh": -5.060171127319336,
+          "local_foil": -17.258390426635742,
+          "final_zh": -0.045459747314453125,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.055583953857422,
+          "local_zh": -5.060159683227539,
+          "local_foil": -17.233577728271484,
+          "final_zh": -0.04280662536621094,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.0556602478027344,
+          "local_zh": -5.06019401550293,
+          "local_foil": -17.181921005249023,
+          "final_zh": -0.0459136962890625,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "pomme",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Apfel\" - 中文: \"",
+      "words": {
+        "FR": "pomme",
+        "DE": "Apfel",
+        "EN": "apple",
+        "ZH": "苹果"
+      },
+      "exact": true,
+      "index": 31,
+      "en_ids": [
+        23182,
+        24149
+      ],
+      "zh_ids": [
+        127392
+      ],
+      "foil": "bread",
+      "foil_ids": [
+        16385,
+        48616
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -1.6991291046142578,
+        "local_zh": -5.709745407104492,
+        "local_foil": -15.627973556518555,
+        "final_zh": -0.4906768798828125,
+        "top1": true
+      },
+      "relative_norm": 0.010619793087244034,
+      "treatment_local": {
+        "local_en": -2.3922786712646484,
+        "local_zh": -5.709726333618164
+      },
+      "reason": null,
+      "max_local_error": 3.910064697265625e-05,
+      "max_zh_shift": 3.910064697265625e-05,
+      "arms": {
+        "english": {
+          "local_en": -2.3922786712646484,
+          "local_zh": -5.709726333618164,
+          "local_foil": -15.678677558898926,
+          "final_zh": -0.473846435546875,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.6991195678710938,
+          "local_zh": -5.709750175476074,
+          "local_foil": -16.893810272216797,
+          "final_zh": -0.46282196044921875,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.6991386413574219,
+          "local_zh": -5.7097368240356445,
+          "local_foil": -15.649385452270508,
+          "final_zh": -0.48862266540527344,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.6991539001464844,
+          "local_zh": -5.709728240966797,
+          "local_foil": -15.62026596069336,
+          "final_zh": -0.49729347229003906,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.699127197265625,
+          "local_zh": -5.7097063064575195,
+          "local_foil": -15.60125732421875,
+          "final_zh": -0.49373817443847656,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.6991405487060547,
+          "local_zh": -5.709748268127441,
+          "local_foil": -15.65528678894043,
+          "final_zh": -0.48688697814941406,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "oiseau",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Vogel\" - 中文: \"",
+      "words": {
+        "FR": "oiseau",
+        "DE": "Vogel",
+        "EN": "bird",
+        "ZH": "鸟"
+      },
+      "exact": true,
+      "index": 33,
+      "en_ids": [
+        12224,
+        23414
+      ],
+      "zh_ids": [
+        122654
+      ],
+      "foil": "horse",
+      "foil_ids": [
+        15580,
+        60775
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -2.1668529510498047,
+        "local_zh": -7.331967353820801,
+        "local_foil": -18.03919219970703,
+        "final_zh": -0.15163421630859375,
+        "top1": true
+      },
+      "relative_norm": 0.011940691620111465,
+      "treatment_local": {
+        "local_en": -2.8600215911865234,
+        "local_zh": -7.331974983215332
+      },
+      "reason": null,
+      "max_local_error": 4.38690185546875e-05,
+      "max_zh_shift": 4.38690185546875e-05,
+      "arms": {
+        "english": {
+          "local_en": -2.8600215911865234,
+          "local_zh": -7.331974983215332,
+          "local_foil": -18.191768646240234,
+          "final_zh": -0.1438884735107422,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.166879653930664,
+          "local_zh": -7.331974983215332,
+          "local_foil": -19.366958618164062,
+          "final_zh": -0.13461685180664062,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.1668777465820312,
+          "local_zh": -7.331995010375977,
+          "local_foil": -18.02350616455078,
+          "final_zh": -0.1508941650390625,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.166858673095703,
+          "local_zh": -7.331987380981445,
+          "local_foil": -18.03766632080078,
+          "final_zh": -0.1499195098876953,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.166891098022461,
+          "local_zh": -7.3320112228393555,
+          "local_foil": -18.091815948486328,
+          "final_zh": -0.14873504638671875,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.1668834686279297,
+          "local_zh": -7.33198356628418,
+          "local_foil": -18.034950256347656,
+          "final_zh": -0.1494922637939453,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "cheval",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Pferd\" - 中文: \"",
+      "words": {
+        "FR": "cheval",
+        "DE": "Pferd",
+        "EN": "horse",
+        "ZH": "马"
+      },
+      "exact": true,
+      "index": 34,
+      "en_ids": [
+        15580,
+        60775
+      ],
+      "zh_ids": [
+        102283,
+        116610
+      ],
+      "foil": "mouse",
+      "foil_ids": [
+        8814,
+        13540
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -1.7530879974365234,
+        "local_zh": -14.21325969696045,
+        "local_foil": -21.606706619262695,
+        "final_zh": -0.06928062438964844,
+        "top1": true
+      },
+      "relative_norm": 0.011659275740385056,
+      "treatment_local": {
+        "local_en": -2.4463233947753906,
+        "local_zh": -14.213292121887207
+      },
+      "reason": null,
+      "max_local_error": 8.821487426757812e-05,
+      "max_zh_shift": 3.24249267578125e-05,
+      "arms": {
+        "english": {
+          "local_en": -2.4463233947753906,
+          "local_zh": -14.213292121887207,
+          "local_foil": -21.90924835205078,
+          "final_zh": -0.06780433654785156,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.753082275390625,
+          "local_zh": -14.213275909423828,
+          "local_foil": -22.89490509033203,
+          "final_zh": -0.06115150451660156,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.7531013488769531,
+          "local_zh": -14.213258743286133,
+          "local_foil": -21.638118743896484,
+          "final_zh": -0.06803321838378906,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.7530899047851562,
+          "local_zh": -14.213245391845703,
+          "local_foil": -21.577106475830078,
+          "final_zh": -0.06771278381347656,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.7530994415283203,
+          "local_zh": -14.213247299194336,
+          "local_foil": -21.615501403808594,
+          "final_zh": -0.06869125366210938,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.753143310546875,
+          "local_zh": -14.21328067779541,
+          "local_foil": -21.600849151611328,
+          "final_zh": -0.06992530822753906,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "poisson",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Fisch\" - 中文: \"",
+      "words": {
+        "FR": "poisson",
+        "DE": "Fisch",
+        "EN": "fish",
+        "ZH": "鱼"
+      },
+      "exact": true,
+      "index": 27,
+      "en_ids": [
+        7795,
+        18668
+      ],
+      "zh_ids": [
+        112101
+      ],
+      "foil": "tree",
+      "foil_ids": [
+        5021,
+        9528
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -0.08069419860839844,
+        "local_zh": -9.26347541809082,
+        "local_foil": -24.132558822631836,
+        "final_zh": -0.1553325653076172,
+        "top1": true
+      },
+      "relative_norm": 0.04678301513195038,
+      "treatment_local": {
+        "local_en": -1.4670600891113281,
+        "local_zh": -9.263545989990234
+      },
+      "reason": null,
+      "max_local_error": 7.152557373046875e-05,
+      "max_zh_shift": 7.05718994140625e-05,
+      "arms": {
+        "english": {
+          "local_en": -1.4670600891113281,
+          "local_zh": -9.263545989990234,
+          "local_foil": -23.3763427734375,
+          "final_zh": -0.18548011779785156,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.08071136474609375,
+          "local_zh": -9.263513565063477,
+          "local_foil": -29.76630401611328,
+          "final_zh": -0.11734771728515625,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.08069229125976562,
+          "local_zh": -9.26350212097168,
+          "local_foil": -23.877498626708984,
+          "final_zh": -0.15631484985351562,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.08069610595703125,
+          "local_zh": -9.263490676879883,
+          "local_foil": -24.400285720825195,
+          "final_zh": -0.1627044677734375,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.08069419860839844,
+          "local_zh": -9.263465881347656,
+          "local_foil": -24.051185607910156,
+          "final_zh": -0.15497779846191406,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.08069610595703125,
+          "local_zh": -9.263481140136719,
+          "local_foil": -24.099987030029297,
+          "final_zh": -0.15383529663085938,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "arbre",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Baum\" - 中文: \"",
+      "words": {
+        "FR": "arbre",
+        "DE": "Baum",
+        "EN": "tree",
+        "ZH": "树"
+      },
+      "exact": true,
+      "index": 28,
+      "en_ids": [
+        5021,
+        9528
+      ],
+      "zh_ids": [
+        110712
+      ],
+      "foil": "flower",
+      "foil_ids": [
+        23153,
+        39853
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -2.4223499298095703,
+        "local_zh": -9.430091857910156,
+        "local_foil": -21.960908889770508,
+        "final_zh": -0.1723155975341797,
+        "top1": true
+      },
+      "relative_norm": 0.021963924169540405,
+      "treatment_local": {
+        "local_en": -3.808624267578125,
+        "local_zh": -9.43010139465332
+      },
+      "reason": null,
+      "max_local_error": 5.53131103515625e-05,
+      "max_zh_shift": 1.52587890625e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.808624267578125,
+          "local_zh": -9.43010139465332,
+          "local_foil": -22.394489288330078,
+          "final_zh": -0.16782379150390625,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.4223251342773438,
+          "local_zh": -9.430095672607422,
+          "local_foil": -24.462554931640625,
+          "final_zh": -0.1316967010498047,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.422332763671875,
+          "local_zh": -9.43010139465332,
+          "local_foil": -22.00836753845215,
+          "final_zh": -0.17108917236328125,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.4222946166992188,
+          "local_zh": -9.430099487304688,
+          "local_foil": -21.998294830322266,
+          "final_zh": -0.17676925659179688,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.4223175048828125,
+          "local_zh": -9.430076599121094,
+          "local_foil": -21.971790313720703,
+          "final_zh": -0.1680583953857422,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.422342300415039,
+          "local_zh": -9.43008804321289,
+          "local_foil": -21.9108829498291,
+          "final_zh": -0.18352508544921875,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "fleur",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Blume\" - 中文: \"",
+      "words": {
+        "FR": "fleur",
+        "DE": "Blume",
+        "EN": "flower",
+        "ZH": "花"
+      },
+      "exact": true,
+      "index": 29,
+      "en_ids": [
+        23153,
+        39853
+      ],
+      "zh_ids": [
+        102185,
+        118111
+      ],
+      "foil": "sun",
+      "foil_ids": [
+        7160,
+        40619
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.055591583251953,
+        "local_zh": -5.060155868530273,
+        "local_foil": -17.211944580078125,
+        "final_zh": -0.044986724853515625,
+        "top1": true
+      },
+      "relative_norm": 0.022189345210790634,
+      "treatment_local": {
+        "local_en": -4.441890716552734,
+        "local_zh": -5.06016731262207
+      },
+      "reason": null,
+      "max_local_error": 3.4332275390625e-05,
+      "max_zh_shift": 3.24249267578125e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.441890716552734,
+          "local_zh": -5.06016731262207,
+          "local_foil": -17.47240447998047,
+          "final_zh": -0.03951263427734375,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.0555572509765625,
+          "local_zh": -5.0601348876953125,
+          "local_foil": -20.04520034790039,
+          "final_zh": -0.03916168212890625,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.055622100830078,
+          "local_zh": -5.060161590576172,
+          "local_foil": -17.15431022644043,
+          "final_zh": -0.04871559143066406,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.05560302734375,
+          "local_zh": -5.060174942016602,
+          "local_foil": -17.30240249633789,
+          "final_zh": -0.045986175537109375,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.0556201934814453,
+          "local_zh": -5.060171127319336,
+          "local_foil": -17.25320053100586,
+          "final_zh": -0.04078102111816406,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.0556106567382812,
+          "local_zh": -5.060188293457031,
+          "local_foil": -17.15045166015625,
+          "final_zh": -0.04686737060546875,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "pomme",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Apfel\" - 中文: \"",
+      "words": {
+        "FR": "pomme",
+        "DE": "Apfel",
+        "EN": "apple",
+        "ZH": "苹果"
+      },
+      "exact": true,
+      "index": 31,
+      "en_ids": [
+        23182,
+        24149
+      ],
+      "zh_ids": [
+        127392
+      ],
+      "foil": "bread",
+      "foil_ids": [
+        16385,
+        48616
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -1.6991291046142578,
+        "local_zh": -5.709745407104492,
+        "local_foil": -15.627973556518555,
+        "final_zh": -0.4906768798828125,
+        "top1": true
+      },
+      "relative_norm": 0.020496908575296402,
+      "treatment_local": {
+        "local_en": -3.0854339599609375,
+        "local_zh": -5.709735870361328
+      },
+      "reason": null,
+      "max_local_error": 2.002716064453125e-05,
+      "max_zh_shift": 2.002716064453125e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.0854339599609375,
+          "local_zh": -5.709735870361328,
+          "local_foil": -15.789541244506836,
+          "final_zh": -0.4527015686035156,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.6991233825683594,
+          "local_zh": -5.709735870361328,
+          "local_foil": -18.052261352539062,
+          "final_zh": -0.4382438659667969,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.6991157531738281,
+          "local_zh": -5.709744453430176,
+          "local_foil": -15.668121337890625,
+          "final_zh": -0.48694610595703125,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.6991291046142578,
+          "local_zh": -5.709725379943848,
+          "local_foil": -15.611831665039062,
+          "final_zh": -0.5037136077880859,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.6991195678710938,
+          "local_zh": -5.709743499755859,
+          "local_foil": -15.5751314163208,
+          "final_zh": -0.49672889709472656,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.6991119384765625,
+          "local_zh": -5.709729194641113,
+          "local_foil": -15.679190635681152,
+          "final_zh": -0.4836559295654297,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "oiseau",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Vogel\" - 中文: \"",
+      "words": {
+        "FR": "oiseau",
+        "DE": "Vogel",
+        "EN": "bird",
+        "ZH": "鸟"
+      },
+      "exact": true,
+      "index": 33,
+      "en_ids": [
+        12224,
+        23414
+      ],
+      "zh_ids": [
+        122654
+      ],
+      "foil": "horse",
+      "foil_ids": [
+        15580,
+        60775
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -2.1668529510498047,
+        "local_zh": -7.331967353820801,
+        "local_foil": -18.03919219970703,
+        "final_zh": -0.15163421630859375,
+        "top1": true
+      },
+      "relative_norm": 0.0234532468020916,
+      "treatment_local": {
+        "local_en": -3.553152084350586,
+        "local_zh": -7.331982612609863
+      },
+      "reason": null,
+      "max_local_error": 6.961822509765625e-05,
+      "max_zh_shift": 6.961822509765625e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.553152084350586,
+          "local_zh": -7.331982612609863,
+          "local_foil": -18.353628158569336,
+          "final_zh": -0.13610076904296875,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.1669139862060547,
+          "local_zh": -7.332036972045898,
+          "local_foil": -20.644725799560547,
+          "final_zh": -0.12021255493164062,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.1668758392333984,
+          "local_zh": -7.33200740814209,
+          "local_foil": -18.005943298339844,
+          "final_zh": -0.15034103393554688,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.1668949127197266,
+          "local_zh": -7.331973075866699,
+          "local_foil": -18.03415870666504,
+          "final_zh": -0.1483612060546875,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.166860580444336,
+          "local_zh": -7.331974983215332,
+          "local_foil": -18.140403747558594,
+          "final_zh": -0.14611053466796875,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.1668701171875,
+          "local_zh": -7.332001686096191,
+          "local_foil": -18.028762817382812,
+          "final_zh": -0.14760589599609375,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "cheval",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Pferd\" - 中文: \"",
+      "words": {
+        "FR": "cheval",
+        "DE": "Pferd",
+        "EN": "horse",
+        "ZH": "马"
+      },
+      "exact": true,
+      "index": 34,
+      "en_ids": [
+        15580,
+        60775
+      ],
+      "zh_ids": [
+        102283,
+        116610
+      ],
+      "foil": "mouse",
+      "foil_ids": [
+        8814,
+        13540
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -1.7530879974365234,
+        "local_zh": -14.21325969696045,
+        "local_foil": -21.606706619262695,
+        "final_zh": -0.06928062438964844,
+        "top1": true
+      },
+      "relative_norm": 0.022613592445850372,
+      "treatment_local": {
+        "local_en": -3.1393699645996094,
+        "local_zh": -14.213238716125488
+      },
+      "reason": null,
+      "max_local_error": 4.1961669921875e-05,
+      "max_zh_shift": 4.1961669921875e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.1393699645996094,
+          "local_zh": -14.213238716125488,
+          "local_foil": -22.21562385559082,
+          "final_zh": -0.066070556640625,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -1.7530670166015625,
+          "local_zh": -14.213240623474121,
+          "local_foil": -24.099895477294922,
+          "final_zh": -0.054653167724609375,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -1.7531089782714844,
+          "local_zh": -14.213251113891602,
+          "local_foil": -21.66571044921875,
+          "final_zh": -0.06697654724121094,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -1.7531166076660156,
+          "local_zh": -14.213263511657715,
+          "local_foil": -21.547439575195312,
+          "final_zh": -0.06637001037597656,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -1.753122329711914,
+          "local_zh": -14.213253021240234,
+          "local_foil": -21.621883392333984,
+          "final_zh": -0.06824302673339844,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -1.753103256225586,
+          "local_zh": -14.213217735290527,
+          "local_foil": -21.593402862548828,
+          "final_zh": -0.07061576843261719,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "souris",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Maus\" - 中文: \"",
+      "words": {
+        "FR": "souris",
+        "DE": "Maus",
+        "EN": "mouse",
+        "ZH": "鼠"
+      },
+      "exact": false,
+      "index": 35,
+      "en_ids": [
+        8814,
+        13540
+      ],
+      "zh_ids": [
+        124142
+      ],
+      "foil": "rabbit",
+      "foil_ids": [
+        39824,
+        87445
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.269479751586914,
+        "local_zh": -7.98687744140625,
+        "local_foil": -5.644369125366211,
+        "final_zh": -1.7373790740966797,
+        "top1": false
+      },
+      "relative_norm": 0.008755594491958618,
+      "treatment_local": {
+        "local_en": -3.962632179260254,
+        "local_zh": -7.986893653869629
+      },
+      "reason": null,
+      "max_local_error": 2.288818359375e-05,
+      "max_zh_shift": 1.621246337890625e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.962632179260254,
+          "local_zh": -7.986893653869629,
+          "local_foil": -5.855290412902832,
+          "final_zh": -1.6634197235107422,
+          "top1": false
+        },
+        "foil": {
+          "local_en": -3.2694568634033203,
+          "local_zh": -7.9868927001953125,
+          "local_foil": -6.479317665100098,
+          "final_zh": -1.6525688171386719,
+          "top1": false
+        },
+        "random_1": {
+          "local_en": -3.2694778442382812,
+          "local_zh": -7.986879348754883,
+          "local_foil": -5.624154090881348,
+          "final_zh": -1.732900619506836,
+          "top1": false
+        },
+        "random_2": {
+          "local_en": -3.2694950103759766,
+          "local_zh": -7.9868927001953125,
+          "local_foil": -5.647313117980957,
+          "final_zh": -1.7359638214111328,
+          "top1": false
+        },
+        "random_3": {
+          "local_en": -3.2694740295410156,
+          "local_zh": -7.986872673034668,
+          "local_foil": -5.635162353515625,
+          "final_zh": -1.7518978118896484,
+          "top1": false
+        },
+        "random_4": {
+          "local_en": -3.2694950103759766,
+          "local_zh": -7.986873626708984,
+          "local_foil": -5.651905059814453,
+          "final_zh": -1.7375621795654297,
+          "top1": false
+        }
+      }
+    },
+    {
+      "concept_id": "étoile",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Stern\" - 中文: \"",
+      "words": {
+        "FR": "étoile",
+        "DE": "Stern",
+        "EN": "star",
+        "ZH": "星"
+      },
+      "exact": true,
+      "index": 38,
+      "en_ids": [
+        6917,
+        12134
+      ],
+      "zh_ids": [
+        78519,
+        115865
+      ],
+      "foil": "cloud",
+      "foil_ids": [
+        9624,
+        12641
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -6.065493583679199,
+        "local_zh": -3.071197509765625,
+        "local_foil": -17.14362335205078,
+        "final_zh": -0.10980796813964844,
+        "top1": true
+      },
+      "relative_norm": 0.007835575379431248,
+      "treatment_local": {
+        "local_en": -6.758604049682617,
+        "local_zh": -3.0711498260498047
+      },
+      "reason": null,
+      "max_local_error": 4.76837158203125e-05,
+      "max_zh_shift": 4.76837158203125e-05,
+      "arms": {
+        "english": {
+          "local_en": -6.758604049682617,
+          "local_zh": -3.0711498260498047,
+          "local_foil": -17.17870330810547,
+          "final_zh": -0.10389900207519531,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -6.06547737121582,
+          "local_zh": -3.071157455444336,
+          "local_foil": -18.034149169921875,
+          "final_zh": -0.10644149780273438,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -6.0654802322387695,
+          "local_zh": -3.071187973022461,
+          "local_foil": -17.157270431518555,
+          "final_zh": -0.10930061340332031,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -6.06546688079834,
+          "local_zh": -3.0711631774902344,
+          "local_foil": -17.18320083618164,
+          "final_zh": -0.11123085021972656,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -6.065462112426758,
+          "local_zh": -3.071207046508789,
+          "local_foil": -17.147476196289062,
+          "final_zh": -0.11079216003417969,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -6.06549072265625,
+          "local_zh": -3.0712051391601562,
+          "local_foil": -17.1313533782959,
+          "final_zh": -0.10651397705078125,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "nuage",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Wolke\" - 中文: \"",
+      "words": {
+        "FR": "nuage",
+        "DE": "Wolke",
+        "EN": "cloud",
+        "ZH": "云"
+      },
+      "exact": false,
+      "index": 39,
+      "en_ids": [
+        9624,
+        12641
+      ],
+      "zh_ids": [
+        103458,
+        115765
+      ],
+      "foil": "rain",
+      "foil_ids": [
+        11422,
+        30193
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -2.819355010986328,
+        "local_zh": -8.979726791381836,
+        "local_foil": -11.558717727661133,
+        "final_zh": -1.7493534088134766,
+        "top1": false
+      },
+      "relative_norm": 0.01046716794371605,
+      "treatment_local": {
+        "local_en": -3.512479782104492,
+        "local_zh": -8.979679107666016
+      },
+      "reason": null,
+      "max_local_error": 6.4849853515625e-05,
+      "max_zh_shift": 6.4849853515625e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.512479782104492,
+          "local_zh": -8.979679107666016,
+          "local_foil": -11.652499198913574,
+          "final_zh": -1.6786842346191406,
+          "top1": false
+        },
+        "foil": {
+          "local_en": -2.8193492889404297,
+          "local_zh": -8.979682922363281,
+          "local_foil": -12.820337295532227,
+          "final_zh": -1.7007217407226562,
+          "top1": false
+        },
+        "random_1": {
+          "local_en": -2.8193225860595703,
+          "local_zh": -8.97966194152832,
+          "local_foil": -11.576851844787598,
+          "final_zh": -1.7483558654785156,
+          "top1": false
+        },
+        "random_2": {
+          "local_en": -2.8193206787109375,
+          "local_zh": -8.979665756225586,
+          "local_foil": -11.555846214294434,
+          "final_zh": -1.7673454284667969,
+          "top1": false
+        },
+        "random_3": {
+          "local_en": -2.8193416595458984,
+          "local_zh": -8.979677200317383,
+          "local_foil": -11.572421073913574,
+          "final_zh": -1.7368698120117188,
+          "top1": false
+        },
+        "random_4": {
+          "local_en": -2.8193225860595703,
+          "local_zh": -8.979682922363281,
+          "local_foil": -11.579917907714844,
+          "final_zh": -1.770212173461914,
+          "top1": false
+        }
+      }
+    },
+    {
+      "concept_id": "pluie",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Regen\" - 中文: \"",
+      "words": {
+        "FR": "pluie",
+        "DE": "Regen",
+        "EN": "rain",
+        "ZH": "雨"
+      },
+      "exact": true,
+      "index": 40,
+      "en_ids": [
+        11422,
+        30193
+      ],
+      "zh_ids": [
+        106786
+      ],
+      "foil": "wind",
+      "foil_ids": [
+        10160,
+        19703
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -0.21380233764648438,
+        "local_zh": -5.819738388061523,
+        "local_foil": -9.564496994018555,
+        "final_zh": -0.04033851623535156,
+        "top1": true
+      },
+      "relative_norm": 0.02300281636416912,
+      "treatment_local": {
+        "local_en": -0.9069461822509766,
+        "local_zh": -5.819761276245117
+      },
+      "reason": null,
+      "max_local_error": 8.20159912109375e-05,
+      "max_zh_shift": 8.20159912109375e-05,
+      "arms": {
+        "english": {
+          "local_en": -0.9069461822509766,
+          "local_zh": -5.819761276245117,
+          "local_foil": -8.949429512023926,
+          "final_zh": -0.05308341979980469,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.21385765075683594,
+          "local_zh": -5.819820404052734,
+          "local_foil": -12.119563102722168,
+          "final_zh": -0.0378570556640625,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.2138042449951172,
+          "local_zh": -5.819753646850586,
+          "local_foil": -9.649881362915039,
+          "final_zh": -0.041454315185546875,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.21380043029785156,
+          "local_zh": -5.819761276245117,
+          "local_foil": -9.500288009643555,
+          "final_zh": -0.041126251220703125,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.21380043029785156,
+          "local_zh": -5.819759368896484,
+          "local_foil": -9.599884033203125,
+          "final_zh": -0.03899383544921875,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.21379470825195312,
+          "local_zh": -5.819791793823242,
+          "local_foil": -9.51570987701416,
+          "final_zh": -0.03874397277832031,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "vent",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Wind\" - 中文: \"",
+      "words": {
+        "FR": "vent",
+        "DE": "Wind",
+        "EN": "wind",
+        "ZH": "风"
+      },
+      "exact": true,
+      "index": 41,
+      "en_ids": [
+        10160,
+        19703
+      ],
+      "zh_ids": [
+        103125
+      ],
+      "foil": "sea",
+      "foil_ids": [
+        9581,
+        37541
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -0.272613525390625,
+        "local_zh": -6.316041946411133,
+        "local_foil": -16.816020965576172,
+        "final_zh": -0.05843925476074219,
+        "top1": true
+      },
+      "relative_norm": 0.02527310885488987,
+      "treatment_local": {
+        "local_en": -0.9657821655273438,
+        "local_zh": -6.316030502319336
+      },
+      "reason": null,
+      "max_local_error": 5.91278076171875e-05,
+      "max_zh_shift": 5.14984130859375e-05,
+      "arms": {
+        "english": {
+          "local_en": -0.9657821655273438,
+          "local_zh": -6.316030502319336,
+          "local_foil": -16.19071388244629,
+          "final_zh": -0.07845878601074219,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.2726726531982422,
+          "local_zh": -6.316068649291992,
+          "local_foil": -19.77652359008789,
+          "final_zh": -0.045948028564453125,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.2726249694824219,
+          "local_zh": -6.315990447998047,
+          "local_foil": -16.82233238220215,
+          "final_zh": -0.061435699462890625,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.27261924743652344,
+          "local_zh": -6.316019058227539,
+          "local_foil": -16.880844116210938,
+          "final_zh": -0.05358314514160156,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.2726173400878906,
+          "local_zh": -6.316032409667969,
+          "local_foil": -16.798480987548828,
+          "final_zh": -0.05801963806152344,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.2726173400878906,
+          "local_zh": -6.316009521484375,
+          "local_foil": -16.811920166015625,
+          "final_zh": -0.06196403503417969,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "mer",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Meer\" - 中文: \"",
+      "words": {
+        "FR": "mer",
+        "DE": "Meer",
+        "EN": "sea",
+        "ZH": "海"
+      },
+      "exact": true,
+      "index": 42,
+      "en_ids": [
+        9581,
+        37541
+      ],
+      "zh_ids": [
+        56235,
+        109283
+      ],
+      "foil": "river",
+      "foil_ids": [
+        5586,
+        15140
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -3.454935073852539,
+        "local_zh": -6.481388092041016,
+        "local_foil": -14.563112258911133,
+        "final_zh": -0.018627166748046875,
+        "top1": true
+      },
+      "relative_norm": 0.008384434506297112,
+      "treatment_local": {
+        "local_en": -4.148073196411133,
+        "local_zh": -6.481372833251953
+      },
+      "reason": null,
+      "max_local_error": 5.53131103515625e-05,
+      "max_zh_shift": 3.24249267578125e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.148073196411133,
+          "local_zh": -6.481372833251953,
+          "local_foil": -14.722121238708496,
+          "final_zh": -0.01807403564453125,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.454925537109375,
+          "local_zh": -6.481382369995117,
+          "local_foil": -15.45457935333252,
+          "final_zh": -0.017024993896484375,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.4549217224121094,
+          "local_zh": -6.481420516967773,
+          "local_foil": -14.545747756958008,
+          "final_zh": -0.018442153930664062,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.4548797607421875,
+          "local_zh": -6.4813995361328125,
+          "local_foil": -14.536164283752441,
+          "final_zh": -0.018960952758789062,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.454906463623047,
+          "local_zh": -6.481380462646484,
+          "local_foil": -14.539058685302734,
+          "final_zh": -0.018276214599609375,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.454923629760742,
+          "local_zh": -6.481420516967773,
+          "local_foil": -14.560163497924805,
+          "final_zh": -0.018789291381835938,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "souris",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Maus\" - 中文: \"",
+      "words": {
+        "FR": "souris",
+        "DE": "Maus",
+        "EN": "mouse",
+        "ZH": "鼠"
+      },
+      "exact": false,
+      "index": 35,
+      "en_ids": [
+        8814,
+        13540
+      ],
+      "zh_ids": [
+        124142
+      ],
+      "foil": "rabbit",
+      "foil_ids": [
+        39824,
+        87445
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.269479751586914,
+        "local_zh": -7.98687744140625,
+        "local_foil": -5.644369125366211,
+        "final_zh": -1.7373790740966797,
+        "top1": false
+      },
+      "relative_norm": 0.01733000949025154,
+      "treatment_local": {
+        "local_en": -4.655783653259277,
+        "local_zh": -7.9868669509887695
+      },
+      "reason": null,
+      "max_local_error": 3.814697265625e-05,
+      "max_zh_shift": 2.6702880859375e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.655783653259277,
+          "local_zh": -7.9868669509887695,
+          "local_foil": -6.0814313888549805,
+          "final_zh": -1.588876724243164,
+          "top1": false
+        },
+        "foil": {
+          "local_en": -3.2695178985595703,
+          "local_zh": -7.986904144287109,
+          "local_foil": -7.300490379333496,
+          "final_zh": -1.5706558227539062,
+          "top1": false
+        },
+        "random_1": {
+          "local_en": -3.269472122192383,
+          "local_zh": -7.986871719360352,
+          "local_foil": -5.604226112365723,
+          "final_zh": -1.7286453247070312,
+          "top1": false
+        },
+        "random_2": {
+          "local_en": -3.2694854736328125,
+          "local_zh": -7.986870765686035,
+          "local_foil": -5.650005340576172,
+          "final_zh": -1.7347087860107422,
+          "top1": false
+        },
+        "random_3": {
+          "local_en": -3.2694759368896484,
+          "local_zh": -7.98689079284668,
+          "local_foil": -5.625985145568848,
+          "final_zh": -1.7662639617919922,
+          "top1": false
+        },
+        "random_4": {
+          "local_en": -3.2694759368896484,
+          "local_zh": -7.986881256103516,
+          "local_foil": -5.659145355224609,
+          "final_zh": -1.7379741668701172,
+          "top1": false
+        }
+      }
+    },
+    {
+      "concept_id": "étoile",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Stern\" - 中文: \"",
+      "words": {
+        "FR": "étoile",
+        "DE": "Stern",
+        "EN": "star",
+        "ZH": "星"
+      },
+      "exact": true,
+      "index": 38,
+      "en_ids": [
+        6917,
+        12134
+      ],
+      "zh_ids": [
+        78519,
+        115865
+      ],
+      "foil": "cloud",
+      "foil_ids": [
+        9624,
+        12641
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -6.065493583679199,
+        "local_zh": -3.071197509765625,
+        "local_foil": -17.14362335205078,
+        "final_zh": -0.10980796813964844,
+        "top1": true
+      },
+      "relative_norm": 0.015405101701617241,
+      "treatment_local": {
+        "local_en": -7.451764106750488,
+        "local_zh": -3.0711746215820312
+      },
+      "reason": null,
+      "max_local_error": 6.103515625e-05,
+      "max_zh_shift": 6.103515625e-05,
+      "arms": {
+        "english": {
+          "local_en": -7.451764106750488,
+          "local_zh": -3.0711746215820312,
+          "local_foil": -17.24395751953125,
+          "final_zh": -0.09751510620117188,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -6.065471649169922,
+          "local_zh": -3.0711631774902344,
+          "local_foil": -18.89436912536621,
+          "final_zh": -0.10333251953125,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -6.065462112426758,
+          "local_zh": -3.071157455444336,
+          "local_foil": -17.169479370117188,
+          "final_zh": -0.10881614685058594,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -6.065450668334961,
+          "local_zh": -3.071136474609375,
+          "local_foil": -17.220500946044922,
+          "final_zh": -0.11262321472167969,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -6.065441131591797,
+          "local_zh": -3.0711669921875,
+          "local_foil": -17.150136947631836,
+          "final_zh": -0.11176300048828125,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -6.065472602844238,
+          "local_zh": -3.0711593627929688,
+          "local_foil": -17.118488311767578,
+          "final_zh": -0.10342979431152344,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "nuage",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Wolke\" - 中文: \"",
+      "words": {
+        "FR": "nuage",
+        "DE": "Wolke",
+        "EN": "cloud",
+        "ZH": "云"
+      },
+      "exact": false,
+      "index": 39,
+      "en_ids": [
+        9624,
+        12641
+      ],
+      "zh_ids": [
+        103458,
+        115765
+      ],
+      "foil": "rain",
+      "foil_ids": [
+        11422,
+        30193
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -2.819355010986328,
+        "local_zh": -8.979726791381836,
+        "local_foil": -11.558717727661133,
+        "final_zh": -1.7493534088134766,
+        "top1": false
+      },
+      "relative_norm": 0.020789630711078644,
+      "treatment_local": {
+        "local_en": -4.205623626708984,
+        "local_zh": -8.979671478271484
+      },
+      "reason": null,
+      "max_local_error": 8.20159912109375e-05,
+      "max_zh_shift": 8.20159912109375e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.205623626708984,
+          "local_zh": -8.979671478271484,
+          "local_foil": -11.75300407409668,
+          "final_zh": -1.6134662628173828,
+          "top1": false
+        },
+        "foil": {
+          "local_en": -2.819324493408203,
+          "local_zh": -8.979681015014648,
+          "local_foil": -14.060371398925781,
+          "final_zh": -1.6556167602539062,
+          "top1": false
+        },
+        "random_1": {
+          "local_en": -2.8192996978759766,
+          "local_zh": -8.979652404785156,
+          "local_foil": -11.593973159790039,
+          "final_zh": -1.7478580474853516,
+          "top1": false
+        },
+        "random_2": {
+          "local_en": -2.819334030151367,
+          "local_zh": -8.979681015014648,
+          "local_foil": -11.552229881286621,
+          "final_zh": -1.7855548858642578,
+          "top1": false
+        },
+        "random_3": {
+          "local_en": -2.819347381591797,
+          "local_zh": -8.979671478271484,
+          "local_foil": -11.585200309753418,
+          "final_zh": -1.7250137329101562,
+          "top1": false
+        },
+        "random_4": {
+          "local_en": -2.8192996978759766,
+          "local_zh": -8.979644775390625,
+          "local_foil": -11.599971771240234,
+          "final_zh": -1.7910957336425781,
+          "top1": false
+        }
+      }
+    },
+    {
+      "concept_id": "pluie",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Regen\" - 中文: \"",
+      "words": {
+        "FR": "pluie",
+        "DE": "Regen",
+        "EN": "rain",
+        "ZH": "雨"
+      },
+      "exact": true,
+      "index": 40,
+      "en_ids": [
+        11422,
+        30193
+      ],
+      "zh_ids": [
+        106786
+      ],
+      "foil": "wind",
+      "foil_ids": [
+        10160,
+        19703
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -0.21380233764648438,
+        "local_zh": -5.819738388061523,
+        "local_foil": -9.564496994018555,
+        "final_zh": -0.04033851623535156,
+        "top1": true
+      },
+      "relative_norm": 0.03409572318196297,
+      "treatment_local": {
+        "local_en": -1.6000957489013672,
+        "local_zh": -5.819772720336914
+      },
+      "reason": null,
+      "max_local_error": 0.0002994537353515625,
+      "max_zh_shift": 0.0002994537353515625,
+      "arms": {
+        "english": {
+          "local_en": -1.6000957489013672,
+          "local_zh": -5.819772720336914,
+          "local_foil": -8.934867858886719,
+          "final_zh": -0.05451393127441406,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.21404647827148438,
+          "local_zh": -5.820037841796875,
+          "local_foil": -13.352701187133789,
+          "final_zh": -0.03689765930175781,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.2138042449951172,
+          "local_zh": -5.819772720336914,
+          "local_foil": -9.689905166625977,
+          "final_zh": -0.04206275939941406,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.21379852294921875,
+          "local_zh": -5.819768905639648,
+          "local_foil": -9.468472480773926,
+          "final_zh": -0.04154396057128906,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.21379470825195312,
+          "local_zh": -5.8197784423828125,
+          "local_foil": -9.616193771362305,
+          "final_zh": -0.03839683532714844,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.2137928009033203,
+          "local_zh": -5.819774627685547,
+          "local_foil": -9.491005897521973,
+          "final_zh": -0.03801536560058594,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "vent",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Wind\" - 中文: \"",
+      "words": {
+        "FR": "vent",
+        "DE": "Wind",
+        "EN": "wind",
+        "ZH": "风"
+      },
+      "exact": true,
+      "index": 41,
+      "en_ids": [
+        10160,
+        19703
+      ],
+      "zh_ids": [
+        103125
+      ],
+      "foil": "sea",
+      "foil_ids": [
+        9581,
+        37541
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -0.272613525390625,
+        "local_zh": -6.316041946411133,
+        "local_foil": -16.816020965576172,
+        "final_zh": -0.05843925476074219,
+        "top1": true
+      },
+      "relative_norm": 0.03869631141424179,
+      "treatment_local": {
+        "local_en": -1.6589183807373047,
+        "local_zh": -6.3160400390625
+      },
+      "reason": null,
+      "max_local_error": 0.0002918243408203125,
+      "max_zh_shift": 0.0002918243408203125,
+      "arms": {
+        "english": {
+          "local_en": -1.6589183807373047,
+          "local_zh": -6.3160400390625,
+          "local_foil": -16.064743041992188,
+          "final_zh": -0.08445930480957031,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -0.2728767395019531,
+          "local_zh": -6.316333770751953,
+          "local_foil": -21.35391616821289,
+          "final_zh": -0.040546417236328125,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -0.27261924743652344,
+          "local_zh": -6.316007614135742,
+          "local_foil": -16.822166442871094,
+          "final_zh": -0.06324386596679688,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -0.2726173400878906,
+          "local_zh": -6.316034317016602,
+          "local_foil": -16.912023544311523,
+          "final_zh": -0.05136299133300781,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -0.2726173400878906,
+          "local_zh": -6.316036224365234,
+          "local_foil": -16.78563690185547,
+          "final_zh": -0.05787849426269531,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -0.2726173400878906,
+          "local_zh": -6.316015243530273,
+          "local_foil": -16.806556701660156,
+          "final_zh": -0.06401252746582031,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "mer",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Meer\" - 中文: \"",
+      "words": {
+        "FR": "mer",
+        "DE": "Meer",
+        "EN": "sea",
+        "ZH": "海"
+      },
+      "exact": true,
+      "index": 42,
+      "en_ids": [
+        9581,
+        37541
+      ],
+      "zh_ids": [
+        56235,
+        109283
+      ],
+      "foil": "river",
+      "foil_ids": [
+        5586,
+        15140
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -3.454935073852539,
+        "local_zh": -6.481388092041016,
+        "local_foil": -14.563112258911133,
+        "final_zh": -0.018627166748046875,
+        "top1": true
+      },
+      "relative_norm": 0.016666356474161148,
+      "treatment_local": {
+        "local_en": -4.8412017822265625,
+        "local_zh": -6.481376647949219
+      },
+      "reason": null,
+      "max_local_error": 5.340576171875e-05,
+      "max_zh_shift": 3.62396240234375e-05,
+      "arms": {
+        "english": {
+          "local_en": -4.8412017822265625,
+          "local_zh": -6.481376647949219,
+          "local_foil": -14.891016960144043,
+          "final_zh": -0.017503738403320312,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -3.4549331665039062,
+          "local_zh": -6.481422424316406,
+          "local_foil": -16.333385467529297,
+          "final_zh": -0.015642166137695312,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -3.4548816680908203,
+          "local_zh": -6.481367111206055,
+          "local_foil": -14.52777099609375,
+          "final_zh": -0.018274307250976562,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -3.4548912048339844,
+          "local_zh": -6.4813690185546875,
+          "local_foil": -14.508728981018066,
+          "final_zh": -0.01930999755859375,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -3.4548816680908203,
+          "local_zh": -6.481361389160156,
+          "local_foil": -14.51450252532959,
+          "final_zh": -0.0179443359375,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -3.454946517944336,
+          "local_zh": -6.481424331665039,
+          "local_foil": -14.556501388549805,
+          "final_zh": -0.018968582153320312,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "rivière",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Fluss\" - 中文: \"",
+      "words": {
+        "FR": "rivière",
+        "DE": "Fluss",
+        "EN": "river",
+        "ZH": "河"
+      },
+      "exact": true,
+      "index": 43,
+      "en_ids": [
+        5586,
+        15140
+      ],
+      "zh_ids": [
+        103232,
+        111463
+      ],
+      "foil": "stone",
+      "foil_ids": [
+        9998,
+        11046
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -2.978647232055664,
+        "local_zh": -9.144402503967285,
+        "local_foil": -20.010334014892578,
+        "final_zh": -0.46433258056640625,
+        "top1": true
+      },
+      "relative_norm": 0.007811282761394978,
+      "treatment_local": {
+        "local_en": -3.6718597412109375,
+        "local_zh": -9.144471168518066
+      },
+      "reason": null,
+      "max_local_error": 6.866455078125e-05,
+      "max_zh_shift": 6.866455078125e-05,
+      "arms": {
+        "english": {
+          "local_en": -3.6718597412109375,
+          "local_zh": -9.144471168518066,
+          "local_foil": -20.210163116455078,
+          "final_zh": -0.4114265441894531,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.9787139892578125,
+          "local_zh": -9.144461631774902,
+          "local_foil": -20.902050018310547,
+          "final_zh": -0.44728660583496094,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.978677749633789,
+          "local_zh": -9.144424438476562,
+          "local_foil": -19.994077682495117,
+          "final_zh": -0.465606689453125,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.9786853790283203,
+          "local_zh": -9.144437789916992,
+          "local_foil": -20.019380569458008,
+          "final_zh": -0.46124267578125,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.9786853790283203,
+          "local_zh": -9.14444637298584,
+          "local_foil": -20.018569946289062,
+          "final_zh": -0.4615211486816406,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.978710174560547,
+          "local_zh": -9.144450187683105,
+          "local_foil": -19.97906494140625,
+          "final_zh": -0.4689350128173828,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "porte",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Tür\" - 中文: \"",
+      "words": {
+        "FR": "porte",
+        "DE": "Tür",
+        "EN": "door",
+        "ZH": "门"
+      },
+      "exact": true,
+      "index": 45,
+      "en_ids": [
+        6134,
+        11020
+      ],
+      "zh_ids": [
+        65789
+      ],
+      "foil": "window",
+      "foil_ids": [
+        3321,
+        5624
+      ],
+      "dose": 2,
+      "baseline": {
+        "local_en": -5.771151542663574,
+        "local_zh": -6.885724067687988,
+        "local_foil": -9.792730331420898,
+        "final_zh": -0.8871936798095703,
+        "top1": true
+      },
+      "relative_norm": 0.007234083488583565,
+      "treatment_local": {
+        "local_en": -6.464308738708496,
+        "local_zh": -6.885735511779785
+      },
+      "reason": null,
+      "max_local_error": 1.621246337890625e-05,
+      "max_zh_shift": 1.1444091796875e-05,
+      "arms": {
+        "english": {
+          "local_en": -6.464308738708496,
+          "local_zh": -6.885735511779785,
+          "local_foil": -9.883050918579102,
+          "final_zh": -0.8803920745849609,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -5.771167755126953,
+          "local_zh": -6.885724067687988,
+          "local_foil": -10.492774963378906,
+          "final_zh": -0.8959856033325195,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -5.771151542663574,
+          "local_zh": -6.88572883605957,
+          "local_foil": -9.793067932128906,
+          "final_zh": -0.8941497802734375,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -5.771153450012207,
+          "local_zh": -6.885732650756836,
+          "local_foil": -9.807373046875,
+          "final_zh": -0.8871231079101562,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -5.771166801452637,
+          "local_zh": -6.885720252990723,
+          "local_foil": -9.796463012695312,
+          "final_zh": -0.8975706100463867,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -5.771158218383789,
+          "local_zh": -6.885727882385254,
+          "local_foil": -9.794486999511719,
+          "final_zh": -0.8857154846191406,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "rivière",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Fluss\" - 中文: \"",
+      "words": {
+        "FR": "rivière",
+        "DE": "Fluss",
+        "EN": "river",
+        "ZH": "河"
+      },
+      "exact": true,
+      "index": 43,
+      "en_ids": [
+        5586,
+        15140
+      ],
+      "zh_ids": [
+        103232,
+        111463
+      ],
+      "foil": "stone",
+      "foil_ids": [
+        9998,
+        11046
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -2.978647232055664,
+        "local_zh": -9.144402503967285,
+        "local_foil": -20.010334014892578,
+        "final_zh": -0.46433258056640625,
+        "top1": true
+      },
+      "relative_norm": 0.015517711639404297,
+      "treatment_local": {
+        "local_en": -4.365110397338867,
+        "local_zh": -9.144547462463379
+      },
+      "reason": null,
+      "max_local_error": 0.00016880035400390625,
+      "max_zh_shift": 0.00014495849609375,
+      "arms": {
+        "english": {
+          "local_en": -4.365110397338867,
+          "local_zh": -9.144547462463379,
+          "local_foil": -20.421279907226562,
+          "final_zh": -0.36348724365234375,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -2.9787063598632812,
+          "local_zh": -9.144424438476562,
+          "local_foil": -21.779695510864258,
+          "final_zh": -0.43154335021972656,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -2.978696823120117,
+          "local_zh": -9.14444637298584,
+          "local_foil": -19.976877212524414,
+          "final_zh": -0.46713829040527344,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -2.978677749633789,
+          "local_zh": -9.14443588256836,
+          "local_foil": -20.02730369567871,
+          "final_zh": -0.45844078063964844,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -2.978666305541992,
+          "local_zh": -9.144417762756348,
+          "local_foil": -20.02565574645996,
+          "final_zh": -0.4590911865234375,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -2.978670120239258,
+          "local_zh": -9.14441967010498,
+          "local_foil": -19.947120666503906,
+          "final_zh": -0.4735755920410156,
+          "top1": true
+        }
+      }
+    },
+    {
+      "concept_id": "porte",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Tür\" - 中文: \"",
+      "words": {
+        "FR": "porte",
+        "DE": "Tür",
+        "EN": "door",
+        "ZH": "门"
+      },
+      "exact": true,
+      "index": 45,
+      "en_ids": [
+        6134,
+        11020
+      ],
+      "zh_ids": [
+        65789
+      ],
+      "foil": "window",
+      "foil_ids": [
+        3321,
+        5624
+      ],
+      "dose": 4,
+      "baseline": {
+        "local_en": -5.771151542663574,
+        "local_zh": -6.885724067687988,
+        "local_foil": -9.792730331420898,
+        "final_zh": -0.8871936798095703,
+        "top1": true
+      },
+      "relative_norm": 0.014505702070891857,
+      "treatment_local": {
+        "local_en": -7.157463550567627,
+        "local_zh": -6.885725021362305
+      },
+      "reason": null,
+      "max_local_error": 1.7642974853515625e-05,
+      "max_zh_shift": 1.1444091796875e-05,
+      "arms": {
+        "english": {
+          "local_en": -7.157463550567627,
+          "local_zh": -6.885725021362305,
+          "local_foil": -9.975414276123047,
+          "final_zh": -0.8754205703735352,
+          "top1": true
+        },
+        "foil": {
+          "local_en": -5.771161079406738,
+          "local_zh": -6.885735511779785,
+          "local_foil": -11.196760177612305,
+          "final_zh": -0.9052877426147461,
+          "top1": true
+        },
+        "random_1": {
+          "local_en": -5.7711639404296875,
+          "local_zh": -6.885730743408203,
+          "local_foil": -9.793540954589844,
+          "final_zh": -0.9011707305908203,
+          "top1": true
+        },
+        "random_2": {
+          "local_en": -5.771154403686523,
+          "local_zh": -6.88572883605957,
+          "local_foil": -9.822198867797852,
+          "final_zh": -0.8870639801025391,
+          "top1": true
+        },
+        "random_3": {
+          "local_en": -5.771158218383789,
+          "local_zh": -6.885727882385254,
+          "local_foil": -9.80031967163086,
+          "final_zh": -0.9080085754394531,
+          "top1": true
+        },
+        "random_4": {
+          "local_en": -5.77115535736084,
+          "local_zh": -6.885729789733887,
+          "local_foil": -9.796374320983887,
+          "final_zh": -0.8842363357543945,
+          "top1": true
+        }
+      }
+    }
+  ],
+  "excluded_tokenization": [
+    {
+      "concept_id": "soleil",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"soleil\" - 中文: \"",
+      "words": {
+        "FR": "soleil",
+        "DE": "Sonne",
+        "EN": "sun",
+        "ZH": "太阳"
+      },
+      "exact": true,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "pain",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"pain\" - 中文: \"",
+      "words": {
+        "FR": "pain",
+        "DE": "Brot",
+        "EN": "bread",
+        "ZH": "面包"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "lapin",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"lapin\" - 中文: \"",
+      "words": {
+        "FR": "lapin",
+        "DE": "Kaninchen",
+        "EN": "rabbit",
+        "ZH": "兔"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "fourmi",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"fourmi\" - 中文: \"",
+      "words": {
+        "FR": "fourmi",
+        "DE": "Ameise",
+        "EN": "ant",
+        "ZH": "蚂蚁"
+      },
+      "exact": true,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "pierre",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"pierre\" - 中文: \"",
+      "words": {
+        "FR": "pierre",
+        "DE": "Stein",
+        "EN": "stone",
+        "ZH": "石头"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "fenêtre",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"fenêtre\" - 中文: \"",
+      "words": {
+        "FR": "fenêtre",
+        "DE": "Fenster",
+        "EN": "window",
+        "ZH": "窗户"
+      },
+      "exact": true,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "chaise",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"chaise\" - 中文: \"",
+      "words": {
+        "FR": "chaise",
+        "DE": "Stuhl",
+        "EN": "chair",
+        "ZH": "椅子"
+      },
+      "exact": true,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "lait",
+      "direction": "FR→ZH",
+      "prompt": "Français: \"montagne\" - 中文: \"山\"\nFrançais: \"neige\" - 中文: \"雪\"\nFrançais: \"feu\" - 中文: \"火\"\nFrançais: \"lune\" - 中文: \"月\"\nFrançais: \"lait\" - 中文: \"",
+      "words": {
+        "FR": "lait",
+        "DE": "Milch",
+        "EN": "milk",
+        "ZH": "牛奶"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "soleil",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Sonne\" - 中文: \"",
+      "words": {
+        "FR": "soleil",
+        "DE": "Sonne",
+        "EN": "sun",
+        "ZH": "太阳"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "pain",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Brot\" - 中文: \"",
+      "words": {
+        "FR": "pain",
+        "DE": "Brot",
+        "EN": "bread",
+        "ZH": "面包"
+      },
+      "exact": true,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "lapin",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Kaninchen\" - 中文: \"",
+      "words": {
+        "FR": "lapin",
+        "DE": "Kaninchen",
+        "EN": "rabbit",
+        "ZH": "兔"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "fourmi",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Ameise\" - 中文: \"",
+      "words": {
+        "FR": "fourmi",
+        "DE": "Ameise",
+        "EN": "ant",
+        "ZH": "蚂蚁"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "pierre",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Stein\" - 中文: \"",
+      "words": {
+        "FR": "pierre",
+        "DE": "Stein",
+        "EN": "stone",
+        "ZH": "石头"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "fenêtre",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Fenster\" - 中文: \"",
+      "words": {
+        "FR": "fenêtre",
+        "DE": "Fenster",
+        "EN": "window",
+        "ZH": "窗户"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "chaise",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Stuhl\" - 中文: \"",
+      "words": {
+        "FR": "chaise",
+        "DE": "Stuhl",
+        "EN": "chair",
+        "ZH": "椅子"
+      },
+      "exact": true,
+      "reason": "нет ZH"
+    },
+    {
+      "concept_id": "lait",
+      "direction": "DE→ZH",
+      "prompt": "Deutsch: \"Berg\" - 中文: \"山\"\nDeutsch: \"Schnee\" - 中文: \"雪\"\nDeutsch: \"Feuer\" - 中文: \"火\"\nDeutsch: \"Mond\" - 中文: \"月\"\nDeutsch: \"Milch\" - 中文: \"",
+      "words": {
+        "FR": "lait",
+        "DE": "Milch",
+        "EN": "milk",
+        "ZH": "牛奶"
+      },
+      "exact": false,
+      "reason": "нет ZH"
+    }
+  ],
+  "summary": {
+    "2": {
+      "covered": 32,
+      "total": 32,
+      "failed": {},
+      "max_zh_shift": 0.0002288818359375,
+      "max_local_error": 0.0003685951232910156,
+      "median_norm": 0.010623648297041655,
+      "top1_before": 29,
+      "top1_after": 29,
+      "top1_lost": 0,
+      "top1_gained": 0,
+      "mean_abs_probability_shift_pp": 1.2661008576175434,
+      "summary": {
+        "all": {
+          "rows": 32,
+          "concepts": 16,
+          "baseline": {
+            "mean": 0.009061247110366821,
+            "low": -0.007215024530887603,
+            "high": 0.025223894417285914,
+            "concepts": 16
+          },
+          "random": {
+            "mean": 0.008922167122364044,
+            "low": -0.007179912179708481,
+            "high": 0.025034878961741915,
+            "concepts": 16
+          },
+          "foil": {
+            "mean": -0.0148237943649292,
+            "low": -0.029693031311035158,
+            "high": -0.001887138187885301,
+            "concepts": 16
+          }
+        },
+        "exact": {
+          "rows": 29,
+          "concepts": 15,
+          "baseline": {
+            "mean": 0.0037903785705566406,
+            "low": -0.01074357827504476,
+            "high": 0.016557033856709792,
+            "concepts": 15
+          },
+          "random": {
+            "mean": 0.003564771016438802,
+            "low": -0.010598514477411905,
+            "high": 0.01609897017478942,
+            "concepts": 15
+          },
+          "foil": {
+            "mean": -0.015116564432779948,
+            "low": -0.030175542831420897,
+            "high": -0.001988542874654138,
+            "concepts": 15
+          }
+        },
+        "FR→ZH": {
+          "rows": 16,
+          "concepts": 16,
+          "baseline": {
+            "mean": 0.005418002605438232,
+            "low": -0.016018563508987428,
+            "high": 0.024152141809463498,
+            "concepts": 16
+          },
+          "random": {
+            "mean": 0.004364967346191406,
+            "low": -0.01656169891357422,
+            "high": 0.022404492646455765,
+            "concepts": 16
+          },
+          "foil": {
+            "mean": -0.02194911241531372,
+            "low": -0.04367024600505829,
+            "high": -0.004825446009635929,
+            "concepts": 16
+          }
+        },
+        "DE→ZH": {
+          "rows": 16,
+          "concepts": 16,
+          "baseline": {
+            "mean": 0.01270449161529541,
+            "low": -0.0009224534034729003,
+            "high": 0.02776621580123899,
+            "concepts": 16
+          },
+          "random": {
+            "mean": 0.013479366898536682,
+            "low": -0.0005743633955717086,
+            "high": 0.02914951853454113,
+            "concepts": 16
+          },
+          "foil": {
+            "mean": -0.007698476314544678,
+            "low": -0.018901424109935762,
+            "high": 0.002787142992019639,
+            "concepts": 16
+          }
+        }
+      }
+    },
+    "4": {
+      "covered": 32,
+      "total": 32,
+      "failed": {},
+      "max_zh_shift": 0.0003643035888671875,
+      "max_local_error": 0.0003643035888671875,
+      "median_norm": 0.020643269643187523,
+      "top1_before": 29,
+      "top1_after": 29,
+      "top1_lost": 0,
+      "top1_gained": 0,
+      "mean_abs_probability_shift_pp": 1.9705538512171357,
+      "summary": {
+        "all": {
+          "rows": 32,
+          "concepts": 16,
+          "baseline": {
+            "mean": 0.025641947984695435,
+            "low": 0.0006737001240253453,
+            "high": 0.053489102423191055,
+            "concepts": 16
+          },
+          "random": {
+            "mean": 0.025454342365264893,
+            "low": 0.0005676481872797013,
+            "high": 0.05330816991627216,
+            "concepts": 16
+          },
+          "foil": {
+            "mean": -0.01763129234313965,
+            "low": -0.03647177442908287,
+            "high": 0.00023641139268872882,
+            "concepts": 16
+          }
+        },
+        "exact": {
+          "rows": 29,
+          "concepts": 15,
+          "baseline": {
+            "mean": 0.015596993764241536,
+            "low": -0.004725485642751057,
+            "high": 0.035356033643086746,
+            "concepts": 15
+          },
+          "random": {
+            "mean": 0.015236123402913412,
+            "low": -0.004651928345362346,
+            "high": 0.03469274481137593,
+            "concepts": 15
+          },
+          "foil": {
+            "mean": -0.017566776275634764,
+            "low": -0.035793884595235186,
+            "high": 0.00044907887776691747,
+            "concepts": 15
+          }
+        },
+        "FR→ZH": {
+          "rows": 16,
+          "concepts": 16,
+          "baseline": {
+            "mean": 0.02212822437286377,
+            "low": -0.00761129856109619,
+            "high": 0.052096670866012544,
+            "concepts": 16
+          },
+          "random": {
+            "mean": 0.020097777247428894,
+            "low": -0.008433961868286132,
+            "high": 0.048630300164222706,
+            "concepts": 16
+          },
+          "foil": {
+            "mean": -0.027107715606689453,
+            "low": -0.0530233234167099,
+            "high": -0.004570692777633677,
+            "concepts": 16
+          }
+        },
+        "DE→ZH": {
+          "rows": 16,
+          "concepts": 16,
+          "baseline": {
+            "mean": 0.0291556715965271,
+            "low": 0.005667093396186829,
+            "high": 0.056726972758769985,
+            "concepts": 16
+          },
+          "random": {
+            "mean": 0.03081090748310089,
+            "low": 0.006428942084312439,
+            "high": 0.05933255143463608,
+            "concepts": 16
+          },
+          "foil": {
+            "mean": -0.008154869079589844,
+            "low": -0.02386542856693268,
+            "high": 0.008250439167022616,
+            "concepts": 16
+          }
+        }
+      }
+    }
+  }
+}
